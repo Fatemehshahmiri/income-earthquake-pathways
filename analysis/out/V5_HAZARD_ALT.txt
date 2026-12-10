@@ -1,0 +1,8 @@
+V5 HAZARD-CONTROL SENSITIVITY  (treatment ln_gdp_pc, controls Magnitude, ln_depth, ln_pgv, ln_psa_30, ln_pop, errors clustered on country)
+
+  specification                      N   G  b1      a2      b2 (p)           exposure regulation
+  primary (SA 3.0 s)               682  56  +0.271  +0.384  −0.448 (0.000)   +0.138   −0.172  
+  PGA in place of SA 3.0 s         682  56  +0.269  +0.394  −0.461 (0.000)   +0.127   −0.182  
+  SA 0.3 s in place of SA 3.0 s    682  56  +0.277  +0.391  −0.466 (0.000)   +0.136   −0.183  
+  SA 1.0 s in place of SA 3.0 s    682  56  +0.266  +0.392  −0.443 (0.000)   +0.130   −0.174  
+  Mw >= 7.5 only                    59  20  +0.460  +0.324  −0.530 (0.163)   +0.139   −0.172  

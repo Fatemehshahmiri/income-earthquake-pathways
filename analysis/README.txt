@@ -22,6 +22,7 @@ code/V5_FINAL_CHECKS.py       country jackknife, within-country edges, stack aud
 code/V5_REFEREE_CHECKS.py     integrity, flexible hazard controls, period split, total deaths, wild bootstrap
                               for the four edges, double machine learning at five seeds
 code/V5_MANUSCRIPT_EXTRAS.py  counts and damage-sample edges quoted in the manuscript
+code/V5_HAZARD_ALT.py      PGA, SA(0.3 s) and SA(1.0 s) in place of SA(3.0 s); Mw >= 7.5 pathways -> out/V5_HAZARD_ALT.txt
 code/V5_ESM_EXTRAS.py         total-GDP decomposition, PGV-repair plausibility, the 39 protocol rows
 code/V5_ERRATA.py             note-only corrections to the code table and dictionary, with a check that no
                               estimation column changes, and the re-coding of three US events -> out/errata/

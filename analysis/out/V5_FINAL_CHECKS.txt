@@ -1,0 +1,29 @@
+
+A. influence of single countries (v5 specification)
+---------------------------------------------------
+  full sample: exposure +0.138 regulation -0.172 b2 -0.448
+  leave one country out, exposure   range +0.114 (JPN) to +0.147 (GTM)
+  leave one country out, regulation range -0.198 (MEX) to -0.146 (PAK)
+  leave one country out, b2         range -0.488 (MEX) to -0.389 (PHL)
+  leave one out, largest cluster p on b2: 0.003 (IRN dropped)
+  four largest contributors dropped (IDN, CHN, IRN, PER): N 410 G 52 exposure +0.143 regulation -0.163 b2 -0.417 (cluster p 0.006)
+
+B. within-country edges, clustered
+----------------------------------
+  country           a1 +0.237 (p 0.018)  a2 +0.285 (p 0.000)  b1 +0.372 (p 0.000)  b2 -0.326 (p 0.019) | exposure +0.088 regulation -0.093
+  country + period  a1 +0.451 (p 0.002)  a2 +0.154 (p 0.162)  b1 +0.371 (p 0.000)  b2 -0.254 (p 0.094) | exposure +0.167 regulation -0.039
+
+C. stack construction audit
+---------------------------
+  controls with an increase inside their stack window: 0
+  treated events crossing another increase of their own country: 0
+  treated events outside +/-20 years: 0
+  stacks 68, of which with treated events both before and after: 37
+---------------------------------------------------------------
+  log deaths       linear -0.495 (p 0.000)  squared +0.010 (p 0.890)
+  design class     linear +0.404 (p 0.000)  squared -0.093 (p 0.001)
+  built-up volume  linear +0.488 (p 0.000)  squared +0.094 (p 0.060)
+  outcome equation with squared income: b1 +0.279 b2 -0.488 (p 0.000)
+  lowest third  N 227 G 25  b1 +0.254 (p 0.001)  b2 -0.479 (p 0.019)
+  middle third  N 228 G 27  b1 +0.437 (p 0.000)  b2 -0.827 (p 0.000)
+  top third     N 227 G 29  b1 +0.246 (p 0.000)  b2 -0.232 (p 0.388)

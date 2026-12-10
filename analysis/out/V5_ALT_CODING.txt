@@ -1,0 +1,11 @@
+coding sensitivity (v5 specification)
+  frozen table                                 changed events   0 | b2 -0.448 (p 0.000) | regulation -0.172 | stacked: 68 increases, post -0.46 -0.69 -0.78, joint post p 0.418
+  ALT_HIGHER rows one tier up                  changed events 122 | b2 -0.434 (p 0.000) | regulation -0.132 | stacked: 64 increases, post -0.26 -0.12 -0.26, joint post p 0.911
+  all flagged rows one tier up                 changed events 129 | b2 -0.440 (p 0.000) | regulation -0.135 | stacked: 64 increases, post -0.26 -0.12 -0.26, joint post p 0.911
+  Philippines, compliance-based alternative    changed events  31 | b2 -0.304 (p 0.031) | regulation -0.127 | stacked: 69 increases, post -0.40 -0.66 -0.84, joint post p 0.455
+
+rows the table leaves unresolved
+  SLV events in the mortality sample: [[1982, 1], [1986, 1], [2001, 3], [2001, 3], [2001, 3], [2019, 3]]
+  SLV 1900-1996 set missing (R5: not guessed)  changed events   0 | b2 -0.442 (p 0.000) | regulation -0.169 | stacked: 67 increases, post -0.45 -0.65 -0.65, joint post p 0.496
+  SLV 1966-1996 coded low code (GEM norms)     changed events   2 | b2 -0.443 (p 0.000) | regulation -0.169 | stacked: 69 increases, post -0.46 -0.69 -0.76, joint post p 0.423
+  ECU high code dated 2005 (CEC 2005)          changed events   0 | b2 -0.448 (p 0.000) | regulation -0.172 | stacked: 68 increases, post -0.48 -0.72 -0.80, joint post p 0.353

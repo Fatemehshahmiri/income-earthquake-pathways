@@ -1,0 +1,72 @@
+================================================================================================
+STAGE 05   POWER SCREEN   (v5 treatment and controls; errors clustered on country)
+================================================================================================
+
+13 candidate mediators
+------------------------------------------------------------------------------------------------
+  mediator                              events  within-country variance  between  within    SE     MDE 80%  MDE / between  verdict
+  ----------------------------------------------------------------------------------------------
+  urban population share                719     16.96%                   +0.001   −0.008    0.013  0.037    28.10          cannot test it
+  ductile stock share, 50 km            717     7.36%                    −1.158   −1.118    1.638  4.589    3.96           cannot test it
+  ductile stock share, struck province  700     5.82%                    −0.965   +0.109    1.265  3.544    3.67           cannot test it
+  ductile stock share, national         718     0.12%                    −0.669   −2.587    7.880  22.078   33.03          cannot test it
+  design class at or above moderate     682     56.17%                   −0.866   −0.259    0.286  0.802    0.93           powered
+  seismic design class, four-point      682     47.16%                   −0.448   −0.254    0.149  0.418    0.93           powered
+  building-quality control index        718     0.00%                    −0.086   absorbed  --     --       --             constant within country
+  regulatory quality                    446     6.96%                    −0.359   +0.477    0.634  1.778    4.95           cannot test it
+  control of corruption                 447     9.30%                    −0.214   +0.278    0.430  1.205    5.62           cannot test it
+  government effectiveness              446     13.48%                   −0.704   −0.296    0.713  1.998    2.84           cannot test it
+  political corruption                  715     11.78%                   +0.158   −0.826    0.675  1.892    11.99          cannot test it
+  national population density           711     3.71%                    −0.136   −9.334    5.572  15.612   115.07         cannot test it
+  built-up volume within 50 km          719     69.62%                   +0.270   +0.369    0.040  0.113    0.42           powered
+
+the verdict
+------------------------------------------------------------------------------------------------
+  candidates                                                     13   
+  the within-country design cannot test                           9   
+  absorbed entirely                                               1   
+
+every candidate through the three objections
+------------------------------------------------------------------------------------------------
+  candidate                                  events  countries  as published  countries weighted equally  per head  within country and period  verdict
+  ----------------------------------------------------------------------------------------------
+  urban population share                     719     80         +0.0013       +0.0091                     +0.0013   −0.0085 !                  not significant to begin with
+  modern-code share of provincial stock      700     76         −0.9646       −0.9525                     −0.9646   +0.1094 !                  not significant to begin with
+  ductile buildings, struck province         700     76         −0.9646       −0.9525                     −0.9646   +0.1094 !                  not significant to begin with
+  ductile replacement cost, struck province  700     76         −1.1064*      −0.9337                     −1.1064*  +0.4935 !                  fails 2 of 3
+  ductile buildings, 50 km                   717     79         −1.1577*      −0.9017                     −1.1577*  −1.1175                    fails 2 of 3
+  ductile buildings, national                718     80         −0.6685       −0.3845                     −0.6685   −2.5873                    not significant to begin with
+  modern stock share, national               718     80         −0.8985       −0.7733                     −0.8985   +0.0340 !                  not significant to begin with
+  design class at or above moderate          682     56         −0.8656*      −0.3386                     −0.8656*  −0.2589                    fails 2 of 3
+  seismic design class, four-point           682     56         −0.4481*      −0.1711                     −0.4481*  −0.2543                    fails 2 of 3
+  any design code in force                   682     56         −0.7098       +0.0285 !                   −0.7098   −0.7320*                   not significant to begin with
+  building-quality control index             718     79         −0.0861       −0.0165                     −0.0861   −0.0000                    not significant to begin with
+  regulatory quality                         446     66         −0.3589*      −0.0523                     −0.3589*  +0.4774 !                  fails 2 of 3
+  control of corruption                      447     66         −0.2142       −0.0983                     −0.2142   +0.2783 !                  not significant to begin with
+  government effectiveness                   446     66         −0.7043*      −0.1933                     −0.7043*  −0.2958                    fails 2 of 3
+  political corruption                       715     78         +0.1578       +0.3697                     +0.1578   −0.8260 !                  not significant to begin with
+  built-up volume, 25 km                     697     80         +0.2115*      +0.1993*                    +0.2115*  +0.2900*                   survives all three
+  built-up volume, 50 km                     719     80         +0.2699*      +0.2141*                    +0.2699*  +0.3693*                   survives all three
+  built-up volume, 100 km                    731     80         +0.3356*      +0.2994*                    +0.3356*  +0.4031*                   survives all three
+  built-up volume, struck province           414     67         −0.0052       +0.0933 !                   −0.0052   +0.2959*!                  not significant to begin with
+  GEM replacement value, 50 km               718     79         +0.1889*      +0.2205*                    +0.1889*  +0.2943*                   survives all three
+  GEM replacement value, struck province     714     76         +0.0247       +0.0541                     +0.0247   +0.2427*                   not significant to begin with
+  GEM occupants, 50 km                       718     79         +0.3389*      +0.3919*                    +0.3389*  +0.3465*                   survives all three
+  national population density                726     77         −0.0241       −0.0025                     −0.0241   −9.9219*                   not significant to begin with
+  candidates run                                                 23   
+  candidates surviving all three                                  5   built-up volume, 25 km, built-up volume, 50 km, built-up volume, 100 km, GEM replacement value, 50 km, GEM occupants, 50 km
+
+could provinces inside one country and year identify it instead
+------------------------------------------------------------------------------------------------
+  events sharing a country and a year with another event                374   
+  of those, in a cell holding two or more provinces                268   
+  such cells                                                     93   
+  stock measure                events  countries  within cell  SE     MDE 80%  MDE with the df correction  between countries
+  ----------------------------------------------------------------------------------------------
+  GEM_Adm1_share_bldg_CDM_CDH  262     23         +4.713       2.117  5.932    7.507                       −1.076
+  GEM_Adm1_share_bldg_CDH      262     23         +8.421       4.580  12.833   16.239                      −1.729
+  GEM_R50_share_bldg_CDM_CDH   268     23         +0.774       3.459  9.692    12.219                      −1.260
+
+================================================================================================
+stage 05 finished in 1.3 s
+================================================================================================

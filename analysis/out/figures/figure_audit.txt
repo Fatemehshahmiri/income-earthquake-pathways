@@ -1,0 +1,5 @@
+Fig2_structure             174.0 x  69.8 mm  font sizes [8.0]  content inside canvas: True
+Fig3_decomposition         174.0 x  73.7 mm  font sizes [8.0, 10.0]  content inside canvas: True
+Fig4_power_screen          174.0 x  83.8 mm  font sizes [8.0]  content inside canvas: True
+Fig5_stacked_event_study   174.0 x  73.7 mm  font sizes [8.0]  content inside canvas: True
+Fig1_study_area            174.0 x 228.6 mm  font sizes [8.0, 10.0]  content inside canvas: True

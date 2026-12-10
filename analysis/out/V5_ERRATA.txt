@@ -1,0 +1,34 @@
+A. code table, note column only
+  CHN 1989: 'probabilistic limit-state design with gamma_RE; seismic grades with plastic-hinge stirrup zones = CDM definition. NOTE: the 2001 revision "adjusted" strong-column-weak-beam increase coefficients, implying GBJ11-89 already had capacity-design factors -> CDH arguable; coded CDM (conservative, rule R5); test CDH in sensitivity'
+      -> 'probabilistic limit-state design with gamma_RE; seismic grades with plastic-hinge stirrup zones = CDM definition. NOTE: the 2001 revision "adjusted" strong-column-weak-beam increase coefficients, implying GBJ11-89 already had capacity-design factors -> CDH arguable; coded CDM as the documented minimum and flagged ALT_HIGHER (rule R7); CDH is tested in the R7 sensitivity run'
+  USA 1976: 'default = UBC-97 zone 4 (High); event-level zone overrides in NOMINAL_EVENT_OVERRIDES.csv'
+      -> 'UBC-97 zone 4 (High) applied to every US event from 1976; no event-level zone overrides exist. Events outside UBC zone 4 would be Moderate under HAZUS-MH Table 5.20; the three mortality-sample events outside California are re-coded in a sensitivity run'
+  PRI 1976: 'Puerto Rico UBC-97 zone 3 (verify)'
+      -> 'Puerto Rico was UBC-97 zone 3 (Lopez et al.; Martinez-Cruzado et al.: design PGA 0.30 g on the main island); post-1975 zone 3 = Moderate-Code under HAZUS-MH Table 5.20'
+  ECU 1900: 'GEM table lists year 2001 with regulation CEC 2005: verify'
+      -> '(cleared)'
+  ECU 1951: 'GEM table lists year 2001 with regulation CEC 2005: verify'
+      -> '(cleared)'
+  ECU 1977: 'GEM table lists year 2001 with regulation CEC 2005: verify'
+      -> '(cleared)'
+  ECU 2001: 'GEM table lists year 2001 with regulation CEC 2005: verify'
+      -> 'GEM lists the high code at 2001 with regulation CEC 2005; kept as GEM gives it (rule R6). Dating it 2005 is a sensitivity run'
+  SLV 1997: 'NEEDS_DECISION: GEM lists 1966, 1989, 1994 norms without a rating; the Pre-Code row before 1997 is NOT supported. Rate 1966-1996 before use.'
+      -> 'Moderate class as GEM gives it for the 1997 norm. The NEEDS_DECISION note concerns the row before 1997 only'
+  columns other than Note that differ from the frozen table: none
+
+B. data dictionary
+  PGV_repaired.source: 'USGS ShakeMap, with the double-exponentiation of 64 info-route records inverted'
+      -> 'USGS ShakeMap, with the double-exponentiation of 66 info-route records inverted'
+  Flag_PGV_repaired.description: '1 for the 64 events whose PGV(MAX) exceeded 300 cm/s and was repaired'
+      -> '1 for the 66 records (64 in the analysis universe, 26 in the mortality sample) whose PGV(MAX) exceeded 300 cm/s and was repaired'
+  GEM_Class.description: 'as supplied in HC_SCM_expanded_dataset.csv'
+      -> 'as supplied in HC_SCM_expanded_dataset.csv. NOT the design class used in the analysis (Nom_tier) and not used by any analysis script; it agrees with Nom_tier on 398 of the 866 records that carry both'
+  check: Flag_PGV_repaired = 1 on 66 records
+  GEM_Class agrees with Nom_tier on 398 of 866 records carrying both (46.0%); on the 337 whose code-table row comes from GEM documentation or Crowley et al., 110 (32.6%)
+
+C. US events outside California, design class re-coded
+  US mortality events outside California: [(1983, 'IDAHO:  BORAH PEAK, CHALLIS, MACKAY'), (1993, 'OREGON:  KLAMATH FALLS'), (2001, 'WASHINGTON:  OLYMPIA, SEATTLE, TACOMA')]
+  as frozen (class 4)      a2 +0.384  b2 -0.448 (p 0.0003)  regulation -0.172
+  one class lower (3)      a2 +0.377  b2 -0.432 (p 0.0006)  regulation -0.163
+  two classes lower (2)    a2 +0.369  b2 -0.411 (p 0.0017)  regulation -0.152

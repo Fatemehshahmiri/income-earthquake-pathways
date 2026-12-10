@@ -1,0 +1,322 @@
+========================================================================================================================
+THE 171 COLUMNS THE BUILD ADDS
+========================================================================================================================
+
+  1,699 rows, one per earthquake, keyed on NOAA_id.
+  171 columns, grouped by where they came from.
+
+  "coverage" is the share of the 1,699 rows that carry a value. The unit is recorded per
+  group rather than per column, so it is given in each group heading, not on every line.
+
+  These are the columns that distinguish the final file from the initial one.
+  No row and no existing column is changed by the build.
+
+------------------------------------------------------------------------------------------------------------------------
+CASUALTIES AND DESTRUCTION   -   26 columns
+  source: NOAA NCEI API (re-extracted)
+  units:  count or ordinal class 1-4
+------------------------------------------------------------------------------------------------------------------------
+  NOAA_damageAmountOrder                          100.0%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_damageAmountOrderTotal                      97.3%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_damageMillionsDollars                       26.8%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_damageMillionsDollarsTotal                  27.0%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_deaths                                      48.6%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_deathsAmountOrder                           49.1%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_deathsAmountOrderTotal                      49.5%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_deathsTotal                                 49.1%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_housesDamaged                               30.8%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_housesDamagedAmountOrder                    47.7%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_housesDamagedAmountOrderTotal               45.9%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_housesDamagedTotal                          29.3%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_housesDestroyed                             31.5%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_housesDestroyedAmountOrder                  43.3%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_housesDestroyedAmountOrderTotal             43.8%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_housesDestroyedTotal                        32.0%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_injuries                                    60.2%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_injuriesAmountOrder                         65.3%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_injuriesAmountOrderTotal                    65.9%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_injuriesTotal                               60.6%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_missing                                      1.2%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_missingAmountOrder                           1.2%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_missingAmountOrderTotal                      1.5%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_missingTotal                                 1.4%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_tsunamiEventId                              14.1%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+  NOAA_volcanoEventId                               0.6%   ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+
+
+------------------------------------------------------------------------------------------------------------------------
+DESIGN   -   1 columns
+  source: derived
+  units:  indicator
+------------------------------------------------------------------------------------------------------------------------
+  in_analysis_universe                            100.0%   1 for the 1,513 events that pass the two pre-specified filters
+
+------------------------------------------------------------------------------------------------------------------------
+DESIGN   -   1 columns
+  source: derived in setup.py / setup2.py
+  units:  ln units or indicator
+------------------------------------------------------------------------------------------------------------------------
+  period_5yr                                      100.0%   five-year period used for the period fixed effect
+
+------------------------------------------------------------------------------------------------------------------------
+ENFORCEMENT   -   2 columns
+  source: World Bank Doing Business (discontinued 2021)
+  units:  index 0-15
+------------------------------------------------------------------------------------------------------------------------
+  BQCI_country_median                              97.1%   country-level median across all available years; this is the v
+  BQCI_year                                        16.1%   Building Quality Control Index for that country and year, medi
+
+------------------------------------------------------------------------------------------------------------------------
+EXPOSURE, GHSL 100 KM DISC   -   22 columns
+  source: JRC GHS-BUILT-V/S R2023A via Google Earth Engine
+  units:  m2 (surface) or m3 (volume)
+------------------------------------------------------------------------------------------------------------------------
+  GHSL100_built_s_1975                            100.0%   built-up surface within 100 km of the epicentre, epoch 1975
+  GHSL100_built_s_1980                            100.0%   built-up surface within 100 km of the epicentre, epoch 1980
+  GHSL100_built_s_1985                            100.0%   built-up surface within 100 km of the epicentre, epoch 1985
+  GHSL100_built_s_1990                            100.0%   built-up surface within 100 km of the epicentre, epoch 1990
+  GHSL100_built_s_1995                            100.0%   built-up surface within 100 km of the epicentre, epoch 1995
+  GHSL100_built_s_2000                            100.0%   built-up surface within 100 km of the epicentre, epoch 2000
+  GHSL100_built_s_2005                            100.0%   built-up surface within 100 km of the epicentre, epoch 2005
+  GHSL100_built_s_2010                            100.0%   built-up surface within 100 km of the epicentre, epoch 2010
+  GHSL100_built_s_2015                            100.0%   built-up surface within 100 km of the epicentre, epoch 2015
+  GHSL100_built_s_2020                            100.0%   built-up surface within 100 km of the epicentre, epoch 2020
+  GHSL100_built_s_2025                            100.0%   built-up surface within 100 km of the epicentre, epoch 2025
+  GHSL100_built_v_1975                            100.0%   built-up volume within 100 km of the epicentre, epoch 1975
+  GHSL100_built_v_1980                            100.0%   built-up volume within 100 km of the epicentre, epoch 1980
+  GHSL100_built_v_1985                            100.0%   built-up volume within 100 km of the epicentre, epoch 1985
+  GHSL100_built_v_1990                            100.0%   built-up volume within 100 km of the epicentre, epoch 1990
+  GHSL100_built_v_1995                            100.0%   built-up volume within 100 km of the epicentre, epoch 1995
+  GHSL100_built_v_2000                            100.0%   built-up volume within 100 km of the epicentre, epoch 2000
+  GHSL100_built_v_2005                            100.0%   built-up volume within 100 km of the epicentre, epoch 2005
+  GHSL100_built_v_2010                            100.0%   built-up volume within 100 km of the epicentre, epoch 2010
+  GHSL100_built_v_2015                            100.0%   built-up volume within 100 km of the epicentre, epoch 2015
+  GHSL100_built_v_2020                            100.0%   built-up volume within 100 km of the epicentre, epoch 2020
+  GHSL100_built_v_2025                            100.0%   built-up volume within 100 km of the epicentre, epoch 2025
+
+------------------------------------------------------------------------------------------------------------------------
+EXPOSURE, GHSL 100 KM DISC   -   2 columns
+  source: derived
+  units:  m2 or m3
+------------------------------------------------------------------------------------------------------------------------
+  GHSL100_surface_at_event_year                    98.8%   linear interpolation of the eleven epochs to the event year; z
+  GHSL100_volume_at_event_year                     98.8%   linear interpolation of the eleven epochs to the event year; z
+
+------------------------------------------------------------------------------------------------------------------------
+EXPOSURE, GHSL 25 KM DISC   -   22 columns
+  source: JRC GHS-BUILT-V/S R2023A via Google Earth Engine
+  units:  m2 (surface) or m3 (volume)
+------------------------------------------------------------------------------------------------------------------------
+  GHSL25_built_s_1975                             100.0%   built-up surface within 25 km of the epicentre, epoch 1975
+  GHSL25_built_s_1980                             100.0%   built-up surface within 25 km of the epicentre, epoch 1980
+  GHSL25_built_s_1985                             100.0%   built-up surface within 25 km of the epicentre, epoch 1985
+  GHSL25_built_s_1990                             100.0%   built-up surface within 25 km of the epicentre, epoch 1990
+  GHSL25_built_s_1995                             100.0%   built-up surface within 25 km of the epicentre, epoch 1995
+  GHSL25_built_s_2000                             100.0%   built-up surface within 25 km of the epicentre, epoch 2000
+  GHSL25_built_s_2005                             100.0%   built-up surface within 25 km of the epicentre, epoch 2005
+  GHSL25_built_s_2010                             100.0%   built-up surface within 25 km of the epicentre, epoch 2010
+  GHSL25_built_s_2015                             100.0%   built-up surface within 25 km of the epicentre, epoch 2015
+  GHSL25_built_s_2020                             100.0%   built-up surface within 25 km of the epicentre, epoch 2020
+  GHSL25_built_s_2025                             100.0%   built-up surface within 25 km of the epicentre, epoch 2025
+  GHSL25_built_v_1975                             100.0%   built-up volume within 25 km of the epicentre, epoch 1975
+  GHSL25_built_v_1980                             100.0%   built-up volume within 25 km of the epicentre, epoch 1980
+  GHSL25_built_v_1985                             100.0%   built-up volume within 25 km of the epicentre, epoch 1985
+  GHSL25_built_v_1990                             100.0%   built-up volume within 25 km of the epicentre, epoch 1990
+  GHSL25_built_v_1995                             100.0%   built-up volume within 25 km of the epicentre, epoch 1995
+  GHSL25_built_v_2000                             100.0%   built-up volume within 25 km of the epicentre, epoch 2000
+  GHSL25_built_v_2005                             100.0%   built-up volume within 25 km of the epicentre, epoch 2005
+  GHSL25_built_v_2010                             100.0%   built-up volume within 25 km of the epicentre, epoch 2010
+  GHSL25_built_v_2015                             100.0%   built-up volume within 25 km of the epicentre, epoch 2015
+  GHSL25_built_v_2020                             100.0%   built-up volume within 25 km of the epicentre, epoch 2020
+  GHSL25_built_v_2025                             100.0%   built-up volume within 25 km of the epicentre, epoch 2025
+
+------------------------------------------------------------------------------------------------------------------------
+EXPOSURE, GHSL 25 KM DISC   -   2 columns
+  source: derived
+  units:  m2 or m3
+------------------------------------------------------------------------------------------------------------------------
+  GHSL25_surface_at_event_year                     92.2%   linear interpolation of the eleven epochs to the event year; z
+  GHSL25_volume_at_event_year                      92.2%   linear interpolation of the eleven epochs to the event year; z
+
+------------------------------------------------------------------------------------------------------------------------
+EXPOSURE, GHSL 50 KM DISC   -   22 columns
+  source: JRC GHS-BUILT-V/S R2023A via Google Earth Engine
+  units:  m2 (surface) or m3 (volume)
+------------------------------------------------------------------------------------------------------------------------
+  GHSL50_built_s_1975                             100.0%   built-up surface within 50 km of the epicentre, epoch 1975
+  GHSL50_built_s_1980                             100.0%   built-up surface within 50 km of the epicentre, epoch 1980
+  GHSL50_built_s_1985                             100.0%   built-up surface within 50 km of the epicentre, epoch 1985
+  GHSL50_built_s_1990                             100.0%   built-up surface within 50 km of the epicentre, epoch 1990
+  GHSL50_built_s_1995                             100.0%   built-up surface within 50 km of the epicentre, epoch 1995
+  GHSL50_built_s_2000                             100.0%   built-up surface within 50 km of the epicentre, epoch 2000
+  GHSL50_built_s_2005                             100.0%   built-up surface within 50 km of the epicentre, epoch 2005
+  GHSL50_built_s_2010                             100.0%   built-up surface within 50 km of the epicentre, epoch 2010
+  GHSL50_built_s_2015                             100.0%   built-up surface within 50 km of the epicentre, epoch 2015
+  GHSL50_built_s_2020                             100.0%   built-up surface within 50 km of the epicentre, epoch 2020
+  GHSL50_built_s_2025                             100.0%   built-up surface within 50 km of the epicentre, epoch 2025
+  GHSL50_built_v_1975                             100.0%   built-up volume within 50 km of the epicentre, epoch 1975
+  GHSL50_built_v_1980                             100.0%   built-up volume within 50 km of the epicentre, epoch 1980
+  GHSL50_built_v_1985                             100.0%   built-up volume within 50 km of the epicentre, epoch 1985
+  GHSL50_built_v_1990                             100.0%   built-up volume within 50 km of the epicentre, epoch 1990
+  GHSL50_built_v_1995                             100.0%   built-up volume within 50 km of the epicentre, epoch 1995
+  GHSL50_built_v_2000                             100.0%   built-up volume within 50 km of the epicentre, epoch 2000
+  GHSL50_built_v_2005                             100.0%   built-up volume within 50 km of the epicentre, epoch 2005
+  GHSL50_built_v_2010                             100.0%   built-up volume within 50 km of the epicentre, epoch 2010
+  GHSL50_built_v_2015                             100.0%   built-up volume within 50 km of the epicentre, epoch 2015
+  GHSL50_built_v_2020                             100.0%   built-up volume within 50 km of the epicentre, epoch 2020
+  GHSL50_built_v_2025                             100.0%   built-up volume within 50 km of the epicentre, epoch 2025
+
+------------------------------------------------------------------------------------------------------------------------
+EXPOSURE, GHSL 50 KM DISC   -   2 columns
+  source: derived
+  units:  m2 or m3
+------------------------------------------------------------------------------------------------------------------------
+  GHSL50_surface_at_event_year                     96.5%   linear interpolation of the eleven epochs to the event year; z
+  GHSL50_volume_at_event_year                      96.5%   linear interpolation of the eleven epochs to the event year; z
+
+------------------------------------------------------------------------------------------------------------------------
+EXPOSURE, ANALYSIS   -   9 columns
+  source: derived in setup.py / setup2.py
+  units:  ln units or indicator
+------------------------------------------------------------------------------------------------------------------------
+  ln_expo_gem_adm1                                 95.9%   ln of GEM replacement value of the struck province
+  ln_expo_gem_r50                                  95.9%   ln of GEM replacement value within 50 km
+  ln_expo_ghsl100                                  98.8%   ln of GHSL built volume within 100 km at the event year
+  ln_expo_ghsl25                                   92.2%   ln of GHSL built volume within 25 km at the event year
+  ln_expo_ghsl50                                   96.5%   ln of GHSL built volume within 50 km at the event year
+  ln_expo_prov                                     56.9%   ln of GHSL built volume of the whole province at the event yea
+  ln_occupants_adm1                                95.9%   ln of province occupants
+  ln_occupants_r50                                 95.9%   ln of occupants within 50 km
+  ln_pop_mmi6                                      19.5%   ln of population at MMI >= VI
+
+------------------------------------------------------------------------------------------------------------------------
+EXPOSURE, PROVINCE PANEL   -   22 columns
+  source: JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons
+  units:  m2 or m3
+------------------------------------------------------------------------------------------------------------------------
+  PROV_built_s_1975                                56.9%   built-up surface of the whole struck province, epoch 1975
+  PROV_built_s_1980                                56.9%   built-up surface of the whole struck province, epoch 1980
+  PROV_built_s_1985                                56.9%   built-up surface of the whole struck province, epoch 1985
+  PROV_built_s_1990                                56.9%   built-up surface of the whole struck province, epoch 1990
+  PROV_built_s_1995                                56.9%   built-up surface of the whole struck province, epoch 1995
+  PROV_built_s_2000                                56.9%   built-up surface of the whole struck province, epoch 2000
+  PROV_built_s_2005                                56.9%   built-up surface of the whole struck province, epoch 2005
+  PROV_built_s_2010                                56.9%   built-up surface of the whole struck province, epoch 2010
+  PROV_built_s_2015                                56.9%   built-up surface of the whole struck province, epoch 2015
+  PROV_built_s_2020                                56.9%   built-up surface of the whole struck province, epoch 2020
+  PROV_built_s_2025                                56.9%   built-up surface of the whole struck province, epoch 2025
+  PROV_built_v_1975                                56.9%   built-up volume of the whole struck province, epoch 1975
+  PROV_built_v_1980                                56.9%   built-up volume of the whole struck province, epoch 1980
+  PROV_built_v_1985                                56.9%   built-up volume of the whole struck province, epoch 1985
+  PROV_built_v_1990                                56.9%   built-up volume of the whole struck province, epoch 1990
+  PROV_built_v_1995                                56.9%   built-up volume of the whole struck province, epoch 1995
+  PROV_built_v_2000                                56.9%   built-up volume of the whole struck province, epoch 2000
+  PROV_built_v_2005                                56.9%   built-up volume of the whole struck province, epoch 2005
+  PROV_built_v_2010                                56.9%   built-up volume of the whole struck province, epoch 2010
+  PROV_built_v_2015                                56.9%   built-up volume of the whole struck province, epoch 2015
+  PROV_built_v_2020                                56.9%   built-up volume of the whole struck province, epoch 2020
+  PROV_built_v_2025                                56.9%   built-up volume of the whole struck province, epoch 2025
+
+------------------------------------------------------------------------------------------------------------------------
+EXPOSURE, PROVINCE PANEL   -   2 columns
+  source: derived
+  units:  m2 or m3
+------------------------------------------------------------------------------------------------------------------------
+  PROV_surface_at_event_year                       56.9%   the province series interpolated to the event year
+  PROV_volume_at_event_year                        56.9%   the province series interpolated to the event year
+
+------------------------------------------------------------------------------------------------------------------------
+HAZARD   -   1 columns
+  source: USGS ShakeMap, with the double-exponentiation of 66 info-route records inverted
+  units:  cm/s
+------------------------------------------------------------------------------------------------------------------------
+  PGV_repaired                                     96.5%   peak ground velocity after repair; equal to PGV(MAX) for every
+
+------------------------------------------------------------------------------------------------------------------------
+HAZARD, ANALYSIS   -   7 columns
+  source: derived in setup.py / setup2.py
+  units:  ln units or indicator
+------------------------------------------------------------------------------------------------------------------------
+  ln_depth                                         99.9%   ln focal depth, depth floored at 1 km before the log
+  ln_pga                                           96.5%   ln peak ground acceleration
+  ln_pgv                                           96.5%   ln peak ground velocity, after the repair described above
+  ln_psa_03                                        96.5%   ln spectral acceleration 0.3 s
+  ln_psa_10                                        96.5%   ln spectral acceleration 1.0 s
+  ln_psa_30                                        95.6%   ln spectral acceleration 3.0 s
+  ln_vs30                                          26.3%   ln Vs30 at the epicentre
+
+------------------------------------------------------------------------------------------------------------------------
+HAZARD, DIAGNOSTIC   -   1 columns
+  source: derived in setup.py / setup2.py
+  units:  ln units or indicator
+------------------------------------------------------------------------------------------------------------------------
+  ln_pgv_asreported                                96.5%   ln peak ground velocity as reported, retained so the repair ca
+
+------------------------------------------------------------------------------------------------------------------------
+INTERVAL-REGRESSION BOUNDS   -   6 columns
+  source: derived
+  units:  ln count
+------------------------------------------------------------------------------------------------------------------------
+  deaths_hi                                        49.1%   upper bound in logs for deaths; equal to the point value when 
+  deaths_lo                                        49.1%   lower bound in logs for deaths; equal to the point value when 
+  houses_hi                                        43.5%   upper bound in logs for houses destroyed; equal to the point v
+  houses_lo                                        43.5%   lower bound in logs for houses destroyed; equal to the point v
+  injuries_hi                                      65.5%   upper bound in logs for injuries; equal to the point value whe
+  injuries_lo                                      65.5%   lower bound in logs for injuries; equal to the point value whe
+
+------------------------------------------------------------------------------------------------------------------------
+OUTCOME   -   4 columns
+  source: derived in setup.py / setup2.py
+  units:  ln units or indicator
+------------------------------------------------------------------------------------------------------------------------
+  fatal_any                                       100.0%   extensive margin: 1 if any death record exists, blank treated 
+  ln_damage_2024usd                                26.8%   ln of CPI-adjusted monetary damage
+  ln_deaths                                        48.6%   ln of recorded deaths
+  ln_deaths_total                                  49.1%   ln of total deaths including secondary causes
+
+------------------------------------------------------------------------------------------------------------------------
+PROVINCE IDENTIFICATION   -   4 columns
+  source: FAO GAUL via Google Earth Engine
+  units:  nan
+------------------------------------------------------------------------------------------------------------------------
+  GAUL_adm1_code                                   77.2%   GAUL admin-1 identifier of the struck province
+  GAUL_adm1_name                                   77.2%   name of the struck province
+  GAUL_country                                     77.2%   country name in the GAUL layer
+  GEM_adm1_id                                      74.7%   GEM admin-1 identifier
+
+------------------------------------------------------------------------------------------------------------------------
+QUALITY FLAG   -   1 columns
+  source: derived in build_master.py
+  units:  indicator
+------------------------------------------------------------------------------------------------------------------------
+  Flag_PGV_repaired                               100.0%   1 for the 66 records whose PGV(MAX) exceeded 300 cm/s and was r
+
+------------------------------------------------------------------------------------------------------------------------
+REGULATION, DE FACTO   -   1 columns
+  source: derived in setup.py / setup2.py
+  units:  ln units or indicator
+------------------------------------------------------------------------------------------------------------------------
+  modern_code_share_adm1                           95.9%   share of the province stock built to moderate or high code
+
+------------------------------------------------------------------------------------------------------------------------
+SEISMIC REGULATION, DE JURE   -   8 columns
+  source: frozen country x year code table (GEM, Crowley et al. 2021, and primary national sources)
+  units:  tier or indicator
+------------------------------------------------------------------------------------------------------------------------
+  Nom_any                                          89.6%   1 if any seismic code is in force (>= 2)
+  Nom_bin                                          89.6%   1 if the tier is moderate or high (>= 3)
+  Nom_class                                        89.6%   the class label
+  Nom_confidence                                   89.6%   coder confidence
+  Nom_source                                       89.6%   citable source for that row
+  Nom_tier                                         89.6%   nominal design class in force that year, 1 = pre-code to 4 = h
+  Nom_uncertain                                    89.6%   1 if the adoption year is uncertain
+  Nom_year_from                                    89.6%   first year of the regime
+
+------------------------------------------------------------------------------------------------------------------------
+TREATMENT   -   3 columns
+  source: derived in setup.py / setup2.py
+  units:  ln units or indicator
+------------------------------------------------------------------------------------------------------------------------
+  ln_density                                       96.2%   ln of national population density
+  ln_gdp_pc                                        96.1%   ln of CPI-adjusted GDP per capita
+  ln_gdp_total                                     96.1%   ln of CPI-adjusted national GDP
+

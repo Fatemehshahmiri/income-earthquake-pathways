@@ -1,0 +1,11 @@
+code table: 190 rows, 67 countries; level basis {'explicit_GEM': 141, 'mapped_by_definition': 39, 'explicit_literature': 6, 'explicit_GEM_text': 2, 'explicit_HAZUS': 2}; confidence {'high': 164, 'medium': 26}; flags {'ALT_HIGHER': 17, 'ALT_HIGHER_POST2006': 7}
+countries with protocol-assigned rows: 20 (AFG, AZE, CHN, GEO, HTI, IDN, IND, IRN, JPN, KGZ, MEX, MMR, NLD, NPL, NZL, PAK, PHL, PNG, RUS, TJK)
+mortality events by basis of their row: {'mapped_by_definition': 418, 'explicit_GEM': 222, 'explicit_GEM_text': 23, 'explicit_HAZUS': 15, 'explicit_literature': 4}
+mortality events on flagged rows: {'ALT_HIGHER': 122, 'ALT_HIGHER_POST2006': 7}
+mortality events in countries with a protocol-assigned row: 65.2%
+design class in the mortality sample: {1.0: 56, 2.0: 102, 3.0: 200, 4.0: 324}
+catalogue events with a dollar damage figure: 455 of 1699
+stacked event study: 68 stacks, 41 treated countries, 5800 rows, 531 distinct treated events
+damage sample (1274 events, 61 countries) a1 +0.342 SE 0.124 p 0.0058
+damage sample (1274 events, 61 countries) a2 +0.357 SE 0.052 p 0.0000
+events left when one country is removed: 596 to 681

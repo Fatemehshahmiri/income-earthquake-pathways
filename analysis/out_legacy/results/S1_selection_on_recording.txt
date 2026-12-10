@@ -1,0 +1,37 @@
+================================================================================================
+STAGE S1   SELECTION ON RECORDING   (v5 treatment and controls; errors clustered on country)
+================================================================================================
+  events with every covariate observed           1274 in 61 countries   
+  of those, a death count recorded                              682   
+  no death count recorded                                       592   
+  smallest death count anywhere in the catalogue                  1   so no event is recorded as a zero
+
+are the unrecorded events different
+------------------------------------------------------------------------------------------------
+                               death count recorded  not recorded
+  ---------------------------------------------------------------
+  magnitude, median            6.20                  5.70
+  damage class, median         2.00                  2.00
+  damage class 1, share        0.19                  0.48
+  damage class 4, share        0.32                  0.07
+  log built-up volume, median  18.00                 17.83
+  design class, median         3.00                  4.00
+  pseudo R-squared of the recording equation                  0.186   
+
+the regulation pathway under four treatments of the gap
+------------------------------------------------------------------------------------------------
+  specification                                                        events  a2      b2      regulation pathway  p on b2
+  ----------------------------------------------------------------------------------------------
+  log deaths, recorded events only (the paper)                         682     +0.384  −0.448  −0.172              < 0.001
+  Poisson, the same events                                             682     +0.384  −0.768  −0.295              < 0.001
+  Poisson, every covariate-complete event, unrecorded counted as zero  1274    +0.357  −0.782  −0.279              < 0.001
+  log deaths, weighted by the inverse probability of being recorded    682     +0.361  −0.414  −0.149              < 0.001
+
+what it bounds
+------------------------------------------------------------------------------------------------
+
+
+
+================================================================================================
+stage S1 finished in 0.0 s
+================================================================================================

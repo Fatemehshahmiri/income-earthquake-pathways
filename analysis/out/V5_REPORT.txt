@@ -1,0 +1,90 @@
+v5 PIPELINE   2026-12-10 21:54   input ../../data/02_final/EQ_MASTER_DATASET_v1.csv
+treatment ln_gdp_pc; controls Magnitude, ln_depth, ln_pgv, ln_psa_30, ln_pop; 682 events, 56 countries
+
+1. Decomposition edges, standard errors clustered on country
+------------------------------------------------------------
+  a1 wealth -> built-up volume                               +0.508  SE 0.095  p 0.000  N 682  G 56
+  a2 wealth -> design class                                  +0.384  SE 0.057  p 0.000  N 682  G 56
+  b1 volume -> deaths                                        +0.271  SE 0.036  p 0.000  N 682  G 56
+  b2 design class -> deaths                                  -0.448  SE 0.124  p 0.000  N 682  G 56
+  theta direct                                               -0.458  SE 0.124  p 0.000  N 682  G 56
+  tau total                                                  -0.492  SE 0.113  p 0.000  N 682  G 56
+  secondary, v4 treatment (ln total GDP, no population control):
+    tau total                                                -0.134  SE 0.091  p 0.141  N 682  G 56
+    a1                                                       +0.099  SE 0.117  p 0.399  N 682  G 56
+    b2                                                       -0.591  SE 0.122  p 0.000  N 682  G 56
+
+2. Confounding of b2 by national capacity (SPEC D3)
+---------------------------------------------------
+  full sample, primary controls                              -0.448  SE 0.124  p 0.000  N 682  G 56
+  capacity-complete events, primary controls                 -0.452  SE 0.124  p 0.000  N 676  G 55
+    + density, urban share, V-Dem corruption                 -0.464  SE 0.135  p 0.001  N 676  G 55
+    + those and BQCI                                         -0.461  SE 0.140  p 0.001  N 676  G 55
+  WGI subsample, primary controls                            -0.351  SE 0.199  p 0.078  N 423  G 48
+  WGI subsample + density, urban, V-Dem                      -0.373  SE 0.208  p 0.074  N 423  G 48
+  WGI subsample + density, urban, V-Dem, 3 WGI               -0.304  SE 0.197  p 0.122  N 423  G 48
+  WGI subsample + all of that + ductile share (bad control, contrast) -0.314  SE 0.199  p 0.114  N 413  G 47
+  Cinelli-Hazlett: multiple k of each benchmark at which b2 turns insignificant / zero
+    full sample    ln_density               b2 -0.464  R2y 0.0003  R2d 0.0283  k(insig) 17.24  k(zero) None
+    full sample    WB_Urban_pct             b2 -0.464  R2y 0.0003  R2d 0.0540  k(insig) 10.09  k(zero) 14.74
+    full sample    VDem_Corruption          b2 -0.464  R2y 0.0008  R2d 0.0090  k(insig) None  k(zero) None
+    WGI subsample  ln_density               b2 -0.304  R2y 0.0068  R2d 0.0056  k(insig) 1.73  k(zero) 16.45
+    WGI subsample  WB_Urban_pct             b2 -0.304  R2y 0.0001  R2d 0.0438  k(insig) 2.04  k(zero) 16.92
+    WGI subsample  VDem_Corruption          b2 -0.304  R2y 0.0069  R2d 0.0018  k(insig) 3.28  k(zero) None
+    WGI subsample  WGI_RegulatoryQuality    b2 -0.304  R2y 0.0003  R2d 0.0192  k(insig) 3.12  k(zero) None
+    WGI subsample  WGI_ControlCorruption    b2 -0.304  R2y 0.0189  R2d 0.0053  k(insig) 1.13  k(zero) 10.31
+    WGI subsample  WGI_GovEffectiveness     b2 -0.304  R2y 0.0346  R2d 0.0011  k(insig) 2.37  k(zero) 17.12
+
+3. Timing: stacked event study with clean controls (SPEC D4)
+------------------------------------------------------------
+  primary, window +/-20  [5800 rows, 68 stacks, 41 treated countries, 56 countries]
+     pre16_20 -0.66 (p 0.332)  pre6_15 -0.58 (p 0.155)  post0_5 -0.46 (p 0.221)  post6_15 -0.69 (p 0.112)  post16_20 -0.78 (p 0.156)
+     joint pre chi2 2.90 p 0.235 | joint post chi2 2.83 p 0.4183 | wild: pre 0.321, post 0.4608
+     post0_5: -0.459 SE 0.371  cluster p 0.2214  wild p 0.2045  MDE80 1.04
+     post6_15: -0.686 SE 0.425  cluster p 0.1123  wild p 0.1142  MDE80 1.19
+     post16_20: -0.784 SE 0.545  cluster p 0.1558  wild p 0.1961  MDE80 1.53
+     average of post windows -0.643 (SE 0.398); largest pre departure 0.658; SE inflation to match wild 1.01
+     breakdown M, cluster SE: post0_5 0.00, post6_15 0.00, post16_20 0.00, average 0.00
+     breakdown M, wild-calibrated: post0_5 0.00, post6_15 0.00, post16_20 0.00, average 0.00
+     pre-period slope of treated relative to controls: +0.0678 per year (SE 0.0454, p 0.141)
+  linear pre-trend removed (second step ignores first-step error)  [5800 rows, 68 stacks, 41 treated countries, 56 countries]
+     pre16_20 +0.27 (p 0.689)  pre6_15 -0.10 (p 0.793)  post0_5 -0.85 (p 0.027)  post6_15 -1.57 (p 0.000)  post16_20 -2.13 (p 0.000)
+     joint pre chi2 0.23 p 0.889 | joint post chi2 18.21 p 0.0004
+  robustness (fixed list):
+  stack x year effects  [5800 rows, 68 stacks, 41 treated countries, 56 countries]
+     pre16_20 -1.16 (p 0.161)  pre6_15 -0.80 (p 0.075)  post0_5 -1.00 (p 0.044)  post6_15 -1.34 (p 0.004)  post16_20 -1.09 (p 0.093)
+     joint pre chi2 5.46 p 0.065 | joint post chi2 9.91 p 0.0194
+  window +/-15  [5529 rows, 65 stacks, 40 treated countries, 56 countries]
+     pre6_15 -0.31 (p 0.374)  post0_5 -0.29 (p 0.391)  post6_15 -0.73 (p 0.093)
+     joint pre chi2 0.80 p 0.370 | joint post chi2 4.17 p 0.1242
+  countries with author-mapped tiers dropped  [1230 rows, 46 stacks, 28 treated countries, 36 countries]
+     pre16_20 +0.01 (p 0.995)  pre6_15 -0.19 (p 0.730)  post0_5 -0.05 (p 0.909)  post6_15 -0.77 (p 0.171)  post16_20 -0.82 (p 0.320)
+     joint pre chi2 0.12 p 0.940 | joint post chi2 2.77 p 0.4290
+  medium-confidence increases dropped  [4681 rows, 56 stacks, 35 treated countries, 55 countries]
+     pre16_20 -0.56 (p 0.563)  pre6_15 -0.22 (p 0.669)  post0_5 +0.14 (p 0.784)  post6_15 -0.13 (p 0.815)  post16_20 -0.36 (p 0.600)
+     joint pre chi2 0.48 p 0.788 | joint post chi2 1.60 p 0.6603
+  IDN, CHN, IRN dropped  [4882 rows, 59 stacks, 38 treated countries, 53 countries]
+     pre16_20 -0.45 (p 0.588)  pre6_15 -0.50 (p 0.338)  post0_5 -0.60 (p 0.273)  post6_15 -0.68 (p 0.243)  post16_20 -1.12 (p 0.233)
+     joint pre chi2 0.99 p 0.610 | joint post chi2 1.79 p 0.6175
+  leave-one-treated-country-out, average of post windows:
+     range -0.771 (GRC) to -0.539 (PAK); all negative: True
+  randomisation inference: increase histories permuted across countries, 999 draws
+     joint post chi2 2.83: p 0.504 | average post -0.643: one-sided p 0.044 | usable draws 999
+
+4. Mechanism and negative-control checks
+----------------------------------------
+  post-code share: mean 0.164; correlation with design class +0.222
+  share alone, country + period FE               share +0.200 (p 0.664)
+  share with design class, country + period FE   share -0.197 (p 0.718)  class -0.273 (p 0.117)
+
+5. Measurement and specification checks
+---------------------------------------
+  exposure = population inside MMI VI            b1 +0.306 (p 0.000)  b2 -0.255 (p 0.438)  N 182 G 35
+  exposure = population inside MMI VII           b1 +0.272 (p 0.000)  b2 -0.240 (p 0.595)  N 142 G 31
+  local night-time control (22-06 solar)         night -0.034 (p 0.823)  b2 -0.448 (p 0.000)  N 682
+  sequential, ln_expo_ghsl50 first: first alone +0.138, chain +0.0005, second alone -0.173, link -0.002 (cluster p 0.924)
+  sequential, Nom_tier first: first alone -0.172, chain -0.0011, second alone +0.139, link -0.011 (cluster p 0.924)
+  Mw >= 7.5 (inclusion independent of consequences): N 59 G 20  total -0.607  exposure +0.139  regulation -0.172  b2 -0.530 (cluster p 0.163)
+  countries weighted equally: total -0.458 exposure +0.065 regulation -0.072 b2 -0.171 (HC3 p 0.263)
+
+finished in 9.4 min

@@ -1,0 +1,186 @@
+========================================================================================================================
+THE INITIAL FILE: HC_SCM_expanded_dataset.csv
+========================================================================================================================
+
+  1,699 rows, one per earthquake, keyed on NOAA_id.
+  100 columns, grouped by where they came from.
+
+  "coverage" is the share of the 1,699 rows that carry a value. The unit is recorded per
+  group rather than per column, so it is given in each group heading, not on every line.
+
+  The builder records these columns as supplied, so the dictionary carries no per-column
+  description for them; the group and the source are what it knows. The names are those
+  of the file we were given and are left unchanged.
+
+------------------------------------------------------------------------------------------------------------------------
+ECONOMY   -   11 columns
+  source: World Bank WDI / IMF CPI
+  units:  millions USD, people, per cent, per km2
+------------------------------------------------------------------------------------------------------------------------
+  CPI_Value                                       100.0%   
+  GDP_Adjusted_2024                                96.1%   
+  GDP_source                                      100.0%   
+  GDPpc_Adjusted_2024                              96.1%   
+  GDPpc_WDI_USD                                    96.1%   
+  TotalGDP($Mil)                                   96.1%   
+  WB_GDPpc_const2015                               96.2%   
+  WB_Land_km2                                      96.2%   
+  WB_Population                                    97.8%   
+  WB_Urban_pct                                     97.8%   
+  density                                          96.2%   
+
+------------------------------------------------------------------------------------------------------------------------
+EVENT IDENTITY   -   9 columns
+  source: NOAA NCEI / USGS ComCat
+  units:  nan
+------------------------------------------------------------------------------------------------------------------------
+  Dy                                              100.0%   
+  Hr                                               99.9%   
+  Location Name                                   100.0%   
+  Mn                                               99.9%   
+  Mo                                              100.0%   
+  NOAA_id                                         100.0%   
+  Sec                                              99.9%   
+  USGS_id                                          98.9%   
+  Year                                            100.0%   
+
+------------------------------------------------------------------------------------------------------------------------
+EXPOSURE, GEM 50 KM   -   4 columns
+  source: GEM Global Exposure Model
+  units:  USD, people, count, share
+------------------------------------------------------------------------------------------------------------------------
+  GEM_R50_n_units                                  95.9%   
+  GEM_R50_occupants                                95.9%   
+  GEM_R50_repl_cost_usd                            95.9%   
+  GEM_R50_share_bldg_CDM_CDH                       95.9%   
+
+------------------------------------------------------------------------------------------------------------------------
+EXPOSURE, GEM ADMIN-1   -   9 columns
+  source: GEM Global Exposure Model
+  units:  USD, people, count, share
+------------------------------------------------------------------------------------------------------------------------
+  GEM_Adm1_ID                                      95.9%   
+  GEM_Adm1_buildings                               95.9%   
+  GEM_Adm1_match                                   95.9%   
+  GEM_Adm1_occupants                               95.9%   
+  GEM_Adm1_repl_cost_usd                           95.9%   
+  GEM_Adm1_share_bldg_CDH                          95.9%   
+  GEM_Adm1_share_bldg_CDM_CDH                      95.9%   
+  GEM_Adm1_share_bldg_CDN                          95.9%   
+  GEM_Adm1_share_cost_CDM_CDH                      95.9%   
+
+------------------------------------------------------------------------------------------------------------------------
+EXPOSURE, GEM NATIONAL   -   6 columns
+  source: GEM Global Exposure Model
+  units:  USD, share
+------------------------------------------------------------------------------------------------------------------------
+  GEM_Nat_repl_cost_usd                            99.6%   
+  GEM_Nat_share_bldg_CDM_CDH                       99.6%   
+  GEM_Nat_share_bldg_CDN                           99.6%   
+  GEM_Nat_share_cost_CDM_CDH                       99.6%   
+  GEM_Stock_Level                                 100.0%   
+  GEM_Stock_Modern_Share                           99.6%   
+
+------------------------------------------------------------------------------------------------------------------------
+GOVERNANCE   -   4 columns
+  source: World Bank WGI / V-Dem
+  units:  index
+------------------------------------------------------------------------------------------------------------------------
+  VDem_Corruption                                  97.8%   
+  WGI_ControlCorruption                            66.5%   
+  WGI_GovEffectiveness                             66.3%   
+  WGI_RegulatoryQuality                            66.3%   
+
+------------------------------------------------------------------------------------------------------------------------
+HAZARD   -   18 columns
+  source: USGS ShakeMap / ComCat / NOAA
+  units:  Mw, km, g, cm/s, MMI, m/s
+------------------------------------------------------------------------------------------------------------------------
+  MMI(MAX)                                         97.8%   
+  Magnitude                                        99.9%   
+  NOAA_Depth                                       99.5%   
+  NOAA_MMI                                         45.1%   
+  NOAA_Mag                                         99.9%   
+  PGA(MAX)                                         96.5%   
+  PGV(MAX)                                         96.5%   
+  PSA 0.3s(MAX)                                    96.5%   
+  PSA 1.0s(MAX)                                    96.5%   
+  PSA 3.0s(MAX)                                    96.5%   
+  ShakeMap_available                               98.9%   
+  Src_PGA                                         100.0%   
+  Src_PGV                                         100.0%   
+  Src_PSA30                                       100.0%   
+  USGS_match_km                                    98.9%   
+  USGS_match_s                                     98.9%   
+  Vs30_Epicentre                                   26.3%   
+  depth                                            99.9%   
+
+------------------------------------------------------------------------------------------------------------------------
+LOCATION   -   9 columns
+  source: NOAA NCEI / USGS / GAUL
+  units:  degrees, km
+------------------------------------------------------------------------------------------------------------------------
+  Country_Name_ISO                                100.0%   
+  Detected_Country                                100.0%   
+  Epicentre_Adm1_name                              99.7%   
+  Epicentre_ISO3                                   99.7%   
+  Epicentre_to_land_km                            100.0%   
+  ISO3                                            100.0%   
+  Latitude                                        100.0%   
+  Longitude                                       100.0%   
+  Multi_Country                                   100.0%   
+
+------------------------------------------------------------------------------------------------------------------------
+LOSS   -   8 columns
+  source: NOAA NCEI
+  units:  millions USD
+------------------------------------------------------------------------------------------------------------------------
+  Damage ($Mil)                                    26.8%   
+  Damage_Adjusted_2024                             26.8%   
+  Damage_Order                                    100.0%   
+  Deaths                                           48.6%   
+  Deaths_Total                                     49.1%   
+  Has_Dollar_Damage                               100.0%   
+  Total_Damage_Mil                                 27.0%   
+  Total_Damage_Order                               97.3%   
+
+------------------------------------------------------------------------------------------------------------------------
+POPULATION EXPOSED   -   5 columns
+  source: USGS PAGER
+  units:  people
+------------------------------------------------------------------------------------------------------------------------
+  PAGER_alertlevel                                 22.6%   
+  PAGER_available                                  98.9%   
+  Pop_Exposed_MMI6plus                             22.7%   
+  Pop_Exposed_MMI7plus                             22.7%   
+  Pop_Exposed_MMI8plus                             22.7%   
+
+------------------------------------------------------------------------------------------------------------------------
+QUALITY FLAG / SAMPLE MEMBERSHIP   -   15 columns
+  source: dataset build pipeline
+  units:  boolean
+------------------------------------------------------------------------------------------------------------------------
+  Flag_Country_Mismatch                           100.0%   
+  Flag_GEM_year_uncertain                         100.0%   
+  Flag_below_Mw_floor                             100.0%   
+  Flag_damage_is_total_only                       100.0%   
+  Flag_no_GDP                                     100.0%   
+  Flag_no_USGS_match                              100.0%   
+  Flag_no_hazard                                  100.0%   
+  Flag_tsunami                                    100.0%   
+  Flag_tsunami_dominated                          100.0%   
+  Flag_weak_USGS_match                            100.0%   
+  In_Original_Dataset                             100.0%   
+  N_flags                                         100.0%   
+  Sample_A_dollar_complete                        100.0%   
+  Sample_B_dollar_with_nominal_GEM                100.0%   
+  Sample_C_any_damage_info                        100.0%   
+
+------------------------------------------------------------------------------------------------------------------------
+SEISMIC CODE, GEM TAXONOMY   -   2 columns
+  source: GEM regulatory taxonomy
+  units:  tier 1-4
+------------------------------------------------------------------------------------------------------------------------
+  GEM_Class                                        51.0%   
+  GEM_Index                                        51.0%   
+

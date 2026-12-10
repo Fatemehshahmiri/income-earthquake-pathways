@@ -1,0 +1,147 @@
+================================================================================================
+STAGE 14   SECOND OUTCOME   (v5 treatment and controls; errors clustered on country)
+================================================================================================
+
+why the ordinal class and not the dollar figure
+------------------------------------------------------------------------------------------------
+  damage class  events in the catalogue  with a dollar figure  share
+  ------------------------------------------------------------------
+  1             643                      16                    2.5%
+  2             552                      108                   19.6%
+  3             204                      53                    26.0%
+  4             300                      278                   92.7%
+  events with no class recorded                                   0   
+  events in NOAA class 0, no damage                               0   
+  estimation sample                              1274 events in 61 countries   against 682 in 56 for mortality
+  the mortality sample is nested inside it                     True   592 further events
+    the estimation sample by class:  1: 415,  2: 422,  3: 179,  4: 258
+    years 1980 to 2024
+
+which dollars the documented boundaries are in
+------------------------------------------------------------------------------------------------
+  damage class  with a dollar figure  smallest  largest    the documented range
+  -----------------------------------------------------------------------------
+  1             16                    0.30      0.93       0 to 1
+  2             108                   1.00      5.00       1 to 5
+  3             53                    5.00      43.00      5 to 24
+  4             278                   25.00     100000.00  25 to --
+
+    the $25M floor of the top class, carried to 2024 dollars, by decade of the event
+  decade  the same floor in 2024 dollars, millions
+  ------------------------------------------------
+  1980s   72.5
+  1990s   52.6
+  2000s   41.3
+  2010s   32.9
+  2020s   26.6
+  basis                      events with both  reproduces the recorded class  within one class
+  --------------------------------------------------------------------------------------------
+  as reported, nominal       436               93.6%                          100.0%
+  converted to 2024 dollars  436               82.1%                          100.0%
+
+the decomposition on damage, by interval regression
+------------------------------------------------------------------------------------------------
+  converged                                      True, largest gradient 1.5e-07   
+  residual standard deviation                                 2.039   log dollars
+  quantity                estimate  SE     p
+  ------------------------------------------------
+  total effect of wealth  −0.048    0.086  0.581
+  direct effect           +0.065    0.113  0.569
+  b1 built-up volume      +0.286    0.038  < 0.001
+  b2 design class         −0.605    0.134  < 0.001
+  exposure pathway        +0.098    --     --
+  regulation pathway      −0.216    --     --
+
+95 per cent intervals, 999 draws over countries
+------------------------------------------------------------------------------------------------
+  quantity                      estimate  interval          excludes zero
+  -----------------------------------------------------------------------
+  total effect                  −0.048    [−0.216, +0.155]  no
+  direct effect                 +0.065    [−0.155, +0.314]  no
+  exposure pathway              +0.098    [+0.023, +0.168]  yes
+  regulation pathway            −0.216    [−0.338, −0.119]  yes
+  b1 built-up volume            +0.286    [+0.235, +0.399]  yes
+  b2 design class               −0.605    [−0.851, −0.303]  yes
+  a2 wealth to design class     +0.357    [+0.257, +0.500]  yes
+  a1 wealth to built-up volume  +0.342    [+0.073, +0.557]  yes
+  draws discarded for non-convergence                      0 of 999   
+
+the same comparison inside countries
+------------------------------------------------------------------------------------------------
+  events per country, on average                                 21   
+  fixed effects                 events  countries  sigma  b1      b2      SE on b2  p       regulation pathway  dummies with no SE
+  ----------------------------------------------------------------------------------------------
+  country                       1274    61         1.838  +0.373  −0.400  0.138     0.0051  −0.130              3 of 69
+  country and five-year period  1274    61         1.823  +0.375  −0.309  0.161     0.0594  −0.064              2 of 77
+
+the same question with no boundary used at all
+------------------------------------------------------------------------------------------------
+  term             estimate  SE     p        odds ratio
+  -----------------------------------------------------
+  wealth           −0.005    0.106  0.9663   0.995
+  built-up volume  +0.243    0.036  < 0.001  1.276
+  design class     −0.327    0.119  0.0080   0.721
+
+the measure, the boundaries and the sample, each changed in turn
+------------------------------------------------------------------------------------------------
+  variant                               events  countries  sigma  total   regulation  b2      p
+  ----------------------------------------------------------------------------------------------
+  undeflated boundaries                 1274    61         2.035  −0.022  −0.140      −0.391  0.0043
+  literal upper bound of 24             1274    61         2.035  −0.047  −0.216      −0.605  < 0.001
+  no dependent events                   1136    61         2.027  −0.040  −0.206      −0.565  < 0.001
+  no uncertain code year                1175    61         2.054  −0.018  −0.219      −0.612  < 0.001
+  high-confidence code rows only        886     50         2.056  −0.039  −0.209      −0.562  < 0.001
+  no weak match or country mismatch     1247    59         2.041  −0.052  −0.218      −0.613  < 0.001
+  no tsunami events                     1103    61         1.977  −0.007  −0.223      −0.599  < 0.001
+  every filter at once                  599     49         1.996  +0.086  −0.226      −0.570  0.0019
+  peak velocity as reported             1274    61         2.025  −0.031  −0.203      −0.567  < 0.001
+  Mw >= 5.5                             979     55         2.062  −0.068  −0.196      −0.550  < 0.001
+  Mw >= 6.0                             660     51         2.105  −0.095  −0.151      −0.417  0.0115
+  dollar subsample, dollars as outcome  388     53         --     +0.360  −0.103      −0.322  0.2906
+  dollar subsample, class as outcome    388     53         1.854  +0.247  −0.069      −0.215  0.4879
+  least squares on the class number     1274    61         --     --      −0.057      −0.161  0.0040
+  ordered probit                        1274    61         --     --      --          −0.195  0.0067
+  variants in which the regulation pathway keeps its sign           14 of 14   
+  variants in which the design class is significant at 5 per cent           13 of 15   
+
+two scales, for reading the coefficient
+------------------------------------------------------------------------------------------------
+  least squares on the class number, b2                      −0.161   in classes
+  the interval regression, b2                                −0.605   in log dollars
+  the ratio                                               3.8 times   
+
+the timing, with damage as the outcome
+------------------------------------------------------------------------------------------------
+  countries that raise their design class during the window           35 of 61   against 33 of 56 for mortality
+  adopters only: 995 events in 35 countries
+  window     events  estimate     SE     p       MDE80
+  ----------------------------------------------------
+  pre15      33      −0.389       0.633  0.5437  1.775
+  pre6_15    106     −0.375       0.350  0.2925  0.982
+  reference  72      0 (omitted)  --     --      --
+  post0_5    107     −0.382       0.314  0.2324  0.881
+  post6_15   249     −0.678       0.444  0.1361  1.245
+  post15     428     −0.498       0.644  0.4450  1.805
+  joint test, the two pre-increase windows       chi2(2) = 1.14, p = 0.5644   sum of squared t 1.52
+  joint test, the three post-increase windows    chi2(3) = 4.60, p = 0.2036   sum of squared t 4.41
+  common pre-period departure detectable at 80% power              1.086   the two pre-period coefficients correlate at +0.60
+
+  with never: 1274 events in 61 countries
+  window     events  estimate     SE     p       MDE80
+  ----------------------------------------------------
+  pre15      33      −0.052       0.521  0.9201  1.459
+  pre6_15    106     −0.217       0.281  0.4426  0.786
+  reference  72      0 (omitted)  --     --      --
+  post0_5    107     −0.424       0.319  0.1890  0.894
+  post6_15   249     −0.883       0.360  0.0170  1.008
+  post15     428     −0.948       0.401  0.0213  1.123
+  joint test, the two pre-increase windows       chi2(2) = 0.63, p = 0.7287   sum of squared t 0.61
+  joint test, the three post-increase windows    chi2(3) = 6.29, p = 0.0982   sum of squared t 13.38
+  common pre-period departure detectable at 80% power              0.855   the two pre-period coefficients correlate at +0.36
+
+
+STAGE STOPPED HERE: KeyError: 'eventstudy'
+
+================================================================================================
+stage 14 finished in 124.9 s
+================================================================================================

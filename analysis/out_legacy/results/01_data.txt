@@ -1,0 +1,73 @@
+================================================================================================
+STAGE 01   DATA   (v5 treatment and controls; errors clustered on country)
+================================================================================================
+
+the file
+------------------------------------------------------------------------------------------------
+  rows                                                         1699   one per earthquake, keyed on the NOAA identifier
+  columns                                                       274   
+  SHA-256 of the input                           b43e91603e6a794a6b53dc1564e83cc6...   
+  years covered                                        1980 to 2024   
+
+from the catalogue to the estimation sample
+------------------------------------------------------------------------------------------------
+  step               events  countries  what it removes
+  ---------------------------------------------------------------------------------
+  catalogue          1699    115        nothing
+  analysis universe  1513    107        Mw below 4.9, and tsunami-dominated events
+  estimation sample  682     56         events missing the outcome or any covariate
+
+what the estimation sample loses, and to what
+------------------------------------------------------------------------------------------------
+  reason                             events in the universe missing it
+  --------------------------------------------------------------------
+  no recorded death count            728
+  no national GDP                    64
+  no built-up volume                 59
+  no design class in the code table  145
+  no national population             37
+  no Magnitude                       0
+  no ln_depth                        0
+  no ln_pgv                          28
+  no ln_psa_30                       29
+  no ln_pop                          37
+
+the sample
+------------------------------------------------------------------------------------------------
+  events                                                        682   
+  countries                                                      56   
+  magnitude, median (range)                        6.2 (4.9 to 9.1)   
+  deaths per event, median                                        4   
+  four largest contributors                      IDN 86, CHN 84, IRN 69, PER 33   39.9% of the sample
+  design-class variance that is within country                47.2%   what the fixed-effect specifications can use
+  countries that change design class                       29 of 56   
+
+events by country
+------------------------------------------------------------------------------------------------
+  IDN 86  CHN 84  IRN 69  PER 33  TUR 32  PHL 31  JPN 26  MEX 24  AFG 23
+  IND 19  PAK 19  ITA 17  CHL 17  ECU 15  PNG 15  USA 14  COL 13  GRC 12
+  NPL 9   DZA 9   MMR 9   GTM 9   CRI 7   SLV 6   VEN 6   NZL 6   RUS 6
+  HTI 5   TJK 4   TZA 4   HND 3   ARG 3   GEO 3   ROU 3   KGZ 3   COD 3
+  SRB 3   AZE 3   NIC 3   MAR 3   PRT 2   DOM 2   EGY 2   BOL 2   CYP 2
+  ESP 2   HRV 2   BGR 1   AUS 1   NLD 1   UGA 1   AUT 1   SVN 1   ALB 1
+  PRI 1   BIH 1
+
+the quality flags
+------------------------------------------------------------------------------------------------
+  flag                  catalogue  universe  sample
+  -------------------------------------------------
+  Country_Mismatch      41         34        9
+  GEM_year_uncertain    111        100       39
+  no_USGS_match         18         5         0
+  weak_USGS_match       24         22        7
+  no_hazard             60         28        0
+  below_Mw_floor        183        0         0
+  no_GDP                67         64        0
+  tsunami               240        238       110
+  damage_is_total_only  7          6         2
+  tsunami_dominated     2          0         0
+  PGV_repaired          66         64        26
+
+================================================================================================
+stage 01 finished in 0.0 s
+================================================================================================

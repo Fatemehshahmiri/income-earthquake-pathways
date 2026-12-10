@@ -1,0 +1,29 @@
+
+E1. data integrity
+------------------
+  events 682, unique NOAA_id 682, multi-country flag 44, years 1980-2024, min deaths 1
+  hour check SLV 1986-10: Hr [17.0] (known 17 UTC)
+  hour check IRN 2003-12: Hr [16.0, 1.0] (known 01 UTC)
+  hour check NPL 2015-04: Hr [6.0] (known 06 UTC)
+
+E2. specification and measurement
+---------------------------------
+  primary                                    N  682 G 56 | a1 +0.508 (p 0.000) a2 +0.384 (p 0.000) b1 +0.271 (p 0.000) b2 -0.448 (p 0.000) | exp +0.138 reg -0.172
+  treatment = WDI GDP pc, constant 2015 USD  N  681 G 56 | a1 +0.558 (p 0.000) a2 +0.435 (p 0.000) b1 +0.280 (p 0.000) b2 -0.406 (p 0.001) | exp +0.156 reg -0.177
+  hazard controls: squares and interactions  N  682 G 56 | a1 +0.522 (p 0.000) a2 +0.384 (p 0.000) b1 +0.228 (p 0.000) b2 -0.352 (p 0.001) | exp +0.119 reg -0.135
+  multi-country events dropped               N  638 G 54 | a1 +0.559 (p 0.000) a2 +0.365 (p 0.000) b1 +0.275 (p 0.000) b2 -0.518 (p 0.000) | exp +0.154 reg -0.189
+  events before 2000                         N  266 G 48 | a1 +0.628 (p 0.000) a2 +0.345 (p 0.000) b1 +0.291 (p 0.000) b2 -0.518 (p 0.013) | exp +0.183 reg -0.179
+  events 2000 and later                      N  416 G 46 | a1 +0.424 (p 0.000) a2 +0.366 (p 0.000) b1 +0.258 (p 0.000) b2 -0.269 (p 0.191) | exp +0.109 reg -0.099
+  outcome = total deaths incl. secondary causes N  682 G 56 | a1 +0.508 (p 0.000) a2 +0.384 (p 0.000) b1 +0.266 (p 0.000) b2 -0.434 (p 0.000) | exp +0.135 reg -0.167
+
+E3. wild cluster bootstrap (restricted, Rademacher, 9,999) for the four edges
+-----------------------------------------------------------------------------
+  a1 +0.508  cluster p 0.0000  wild p 0.0005
+  a2 +0.384  cluster p 0.0000  wild p 0.0001
+  b1 +0.271  cluster p 0.0000  wild p 0.0001
+  b2 -0.448  cluster p 0.0006  wild p 0.0089
+
+E4. double machine learning for b2, five seeds each (5-fold cross-fitting, clustered SE)
+----------------------------------------------------------------------------------------
+  random forest      b2 -0.236 (p 0.116)  -0.275 (p 0.053)  -0.241 (p 0.118)  -0.259 (p 0.084)  -0.193 (p 0.234)
+  gradient boosting  b2 -0.364 (p 0.007)  -0.357 (p 0.003)  -0.357 (p 0.009)  -0.315 (p 0.017)  -0.339 (p 0.007)

@@ -1,0 +1,57 @@
+================================================================================================
+STAGE 02   DECOMPOSITION   (v5 treatment and controls; errors clustered on country)
+================================================================================================
+
+the total effect, and the three parts it is the sum of
+------------------------------------------------------------------------------------------------
+  quantity                          estimate  SE     p
+  ----------------------------------------------------------
+  total effect of wealth            −0.492    0.113  < 0.001
+  direct, through neither mediator  −0.458    --     < 0.001
+  indirect through exposure         +0.138    --     --
+  indirect through regulation       −0.172    --     --
+  sum of the three                  −0.492    --     --
+  residual                          4.4e-16   --     --
+
+the four edges
+------------------------------------------------------------------------------------------------
+  edge                           estimate  SE     p        reading
+  ----------------------------------------------------------------------------------------------
+  a1  wealth to built-up volume  +0.508    0.095  < 0.001  a log point of GDP goes with +0.508 log points of volume
+  b1  built-up volume to deaths  +0.271    0.036  < 0.001  a log point of volume goes with +0.271 log deaths
+  a2  wealth to design class     +0.384    0.057  < 0.001  a log point of GDP goes with +0.384 of a class
+  b2  design class to deaths     −0.448    0.124  < 0.001  one class goes with 36% fewer deaths
+
+what the two pathways do to each other
+------------------------------------------------------------------------------------------------
+  regulation pathway, as a multiple of the exposure pathway                1.2   
+
+the same decomposition with the hazard controls removed, for contrast
+------------------------------------------------------------------------------------------------
+  specification                          total   direct  exposure  regulation
+  ---------------------------------------------------------------------------
+  with the shaking controls (the paper)  −0.492  −0.458  +0.138    −0.172
+  without them                           −0.316  −0.280  +0.073    −0.109
+
+what the composition of the sample does to it
+------------------------------------------------------------------------------------------------
+  specification                              events  countries  total   direct  exposure  regulation  b2      p
+  ----------------------------------------------------------------------------------------------
+  the paper                                  682     56         −0.492  −0.458  +0.138    −0.172      −0.448  < 0.001
+  countries weighted equally                 682     56         −0.458  −0.452  +0.065    −0.072      −0.171  0.1933
+  per head: adding log population            682     56         −0.492  −0.458  +0.138    −0.172      −0.448  < 0.001
+  both at once                               682     56         −0.458  −0.452  +0.065    −0.072      −0.171  0.1936
+  the four largest contributors removed      410     52         −0.578  −0.558  +0.143    −0.163      −0.417  0.0059
+  those removed, and per head                410     52         −0.578  −0.558  +0.143    −0.163      −0.417  0.0059
+  those removed, countries weighted equally  410     52         −0.467  −0.458  +0.066    −0.075      −0.179  0.1890
+  the four largest contributors                  IDN 86, CHN 84, IRN 69, PER 33   39.9% of the sample
+  cap                     median events  total                     regulation                b2
+  ----------------------------------------------------------------------------------------------
+  at most 20 per country  454            −0.547  [−0.591, −0.500]  −0.157  [−0.185, −0.126]  −0.392  [−0.463, −0.317]
+  at most 15 per country  397            −0.543  [−0.605, −0.474]  −0.152  [−0.199, −0.114]  −0.369  [−0.487, −0.285]
+  at most 10 per country  313            −0.537  [−0.623, −0.446]  −0.133  [−0.194, −0.081]  −0.313  [−0.452, −0.192]
+  at most 5 per country   201            −0.519  [−0.673, −0.391]  −0.123  [−0.214, −0.025]  −0.276  [−0.474, −0.060]
+
+================================================================================================
+stage 02 finished in 12.0 s
+================================================================================================

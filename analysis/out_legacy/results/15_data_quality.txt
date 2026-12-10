@@ -1,0 +1,48 @@
+================================================================================================
+STAGE 15   DATA QUALITY   (v5 treatment and controls; errors clustered on country)
+================================================================================================
+
+the depth floor
+------------------------------------------------------------------------------------------------
+  events in the sample with a focal depth below 1 km                  3   
+  the same, in the analysis universe                              7   
+  the same, in the catalogue                                     12   
+  treatment of the shallow events   regulation pathway
+  ----------------------------------------------------
+  the paper: floored at 1 km        −0.172
+  the three events dropped instead  −0.175
+  floored at 0.1 km                 −0.173
+  floored at 5 km                   −0.172
+
+catalogue duplicates
+------------------------------------------------------------------------------------------------
+  USGS identifiers appearing on more than one row                  1   
+    usp000grfr on 2 rows: 2008 MYANMAR (BURMA) (universe=0); 2008 CHINA:  YUNNAN PROVINCE:  SIMAO (universe=0)
+
+the magnitude floor, and what selection into the catalogue could do
+------------------------------------------------------------------------------------------------
+  floor      events  countries  total   regulation  b2      p
+  -----------------------------------------------------------------
+  Mw >= 4.9  682     56         −0.492  −0.172      −0.448  < 0.001
+  Mw >= 5.5  593     52         −0.511  −0.180      −0.462  < 0.001
+  Mw >= 6.0  437     48         −0.577  −0.169      −0.425  0.0164
+  Mw >= 6.5  274     41         −0.612  −0.209      −0.520  0.0223
+
+every quality filter in turn
+------------------------------------------------------------------------------------------------
+  events inside an earlier larger event's Gardner-Knopoff window        182 of 1698   
+  filter                                       events  countries  total   exposure  regulation  b2      p
+  ----------------------------------------------------------------------------------------------
+  the paper                                    682     56         −0.492  +0.138    −0.172      −0.448  < 0.001
+  no dependent events                          610     56         −0.538  +0.149    −0.170      −0.431  0.0014
+  no uncertain code year                       643     56         −0.471  +0.145    −0.190      −0.491  < 0.001
+  high-confidence code rows only               458     45         −0.524  +0.163    −0.185      −0.413  0.0026
+  no weak catalogue match or country mismatch  666     54         −0.497  +0.134    −0.192      −0.494  < 0.001
+  no tsunami events                            572     55         −0.510  +0.090    −0.185      −0.455  < 0.001
+  every filter at once                         304     44         −0.527  +0.104    −0.231      −0.469  0.0018
+  peak velocity as extracted, repair undone    682     56         −0.466  +0.142    −0.164      −0.423  0.0011
+  events with a repaired velocity dropped      656     55         −0.504  +0.149    −0.166      −0.423  0.0015
+
+================================================================================================
+stage 15 finished in 0.2 s
+================================================================================================

@@ -1,0 +1,65 @@
+A. decomposition under the two treatments, errors clustered on country
+  ln GDP per head + ln population (primary)    tau -0.492 (p 0.000) theta -0.458 a1 +0.508 (p 0.000) a2 +0.384 b1 +0.271 b2 -0.448 (p 0.0003) exp +0.138 reg -0.172
+  ln total GDP, no population control (v4)     tau -0.134 (p 0.141) theta +0.016 a1 +0.099 (p 0.399) a2 +0.282 b1 +0.162 b2 -0.591 (p 0.0000) exp +0.016 reg -0.166
+
+B. peak-ground-velocity repair: plausibility against magnitude and depth, catalogue records
+  flagged 66 of 1639 records with a PGV value; route of flagged: {'info': np.int64(66)}
+  stored PGV, flagged: 307.4 to 8.52e+47 cm/s; unflagged maximum 217.8 cm/s
+  repaired PGV, flagged: 5.73 to 110.36 cm/s, median 18.21
+  ln PGV on Mw and ln depth, unflagged: slope Mw 1.063, R2 0.748, residual sd 0.576, N 1573
+  flagged, repaired  residual median +0.14; inside the 1st-99th centile of unflagged residuals: 66 of 66
+  flagged, as stored residual median +15.68; inside the 1st-99th centile of unflagged residuals: 0 of 66
+  unflagged residual 1st-99th centile: -1.39 to +1.56
+
+C. code-table rows assigned under the protocol (Level_basis = mapped_by_definition)
+  AFG|2012-2100|3|Afghanistan Building Code 2012 (references IBC 2009)|medium|ALT_HIGHER|11
+  AZE|1957-2100|2|SN-8-57 (1957); SNiP II-A.12-69; SNiP II-7-81 (until 2009 per GEM)|medium|ALT_HIGHER|3
+  CHN|1974-1988|2|TJ11-74 (trial); TJ11-78|high||6
+  CHN|1989-2000|3|GBJ11-89 (approved 1989, implemented 1990)|medium|ALT_HIGHER|21
+  CHN|2001-2100|4|GB50011-2001 (issued July 2001, effective 2002); GB50011-2010|high||57
+  GEO|1957-2100|2|SN-8-57 (1957); SNiP II-A.12-69; SNiP II-7-81 (until 2009 per GEM)|medium|ALT_HIGHER|3
+  HTI|2012-2100|3|CNBH 2012 (seismic provisions; ICC-based)|medium|ALT_HIGHER|3
+  IDN|1970-1982|2|PMI 1970 (N.I-18:1970) + PBI 1971|high||2
+  IDN|1983-2001|3|PPTGIUG 1983 / SKBI 1.3.53.1987 / SNI 1726-1989-F, with SKBI 2.3.53.1987 and SK SNI T-15-1991-03|medium||20
+  IDN|2002-2100|4|SNI 03-1726-2002 (UBC97/NEHRP97) + SNI 2847-2002 (ACI 318-99); SNI 1726:2012; SNI 1726:2019|high||64
+  IND|1962-1992|2|IS 1893 (1962, 1966, 1970, 1975, 1984); IS 4326|high||4
+  IND|1993-2015|3|IS 13920:1993 ductile detailing + IS 1893:2002|medium|ALT_HIGHER|12
+  IND|2016-2100|4|IS 1893:2016 + IS 13920:2016|medium||3
+  IRN|1900-1966|1|no seismic design regulation|medium||0
+  IRN|1967-1998|2|1967 Seismic Safety Code; Standard 2800 1st ed. (approved 1988)|medium||29
+  IRN|1999-2004|3|Standard 2800 2nd ed. (approved by government 5 Dec 1999)|medium|ALT_HIGHER|9
+  IRN|2005-2100|4|Standard 2800 3rd ed. (Persian 2005 [CIP 1384]; English 2007); 4th ed. 2014/2015|high||31
+  JPN|1924-1970|2|Urban Building Law seismic coefficient (1924); Building Standard Law 1950 (k=0.2, allowable stress)|high||0
+  JPN|1971-1980|3|1971 revision of BSL Enforcement Order|high|ALT_HIGHER|1
+  JPN|1981-2100|4|1981 "new seismic design" (effective 1 June 1981); 2000 performance-based revision|high||25
+  KGZ|1957-2100|2|SN-8-57 (1957); SNiP II-A.12-69; SNiP II-7-81; SNiP KR 20-02:2009|medium|ALT_HIGHER|3
+  MEX|1900-1941|1|no seismic design code|high||0
+  MEX|1942-1975|2|MCBC 1942 (ASD); 1957; 1966|high||0
+  MEX|1976-1986|3|RCDF 1976 + Technical Norms|high||5
+  MEX|1987-2100|3|RCDF 1987 (post-1985); RCDF/NTC 2004; 2017|medium|ALT_HIGHER|19
+  MMR|1900-2015|1|no enacted national building code (MNBC 2012 provisional)|medium||6
+  MMR|2016-2100|3|MNBC 2016 (ASCE 7-05 based)|medium|ALT_HIGHER|3
+  NLD|1900-2014|1|no seismic design regulation (NPR 9998 Groningen only from 2015)|medium||1
+  NPL|1994-2019|2|NBC 105:1994|high||3
+  NPL|2020-2100|4|NBC 105:2020|high||4
+  NZL|1935-1991|2|1935 by-law (0.08W); NZSS 1900 (1965); NZS 4203:1976; NZS 4203:1984|medium|ALT_HIGHER|1
+  NZL|1992-2003|3|NZS 4203:1992 (limit state)|medium|ALT_HIGHER|0
+  NZL|2004-2100|4|NZS 1170.5:2004 with capacity design|high||5
+  PAK|2007-2100|3|Building Code of Pakistan - Seismic Provisions 2007 (references American codes)|medium|ALT_HIGHER|8
+  PHL|1972-1981|3|NSCB 1972 (based on UBC 1970)|medium||0
+  PHL|1982-2100|4|NSCB 1982 (UBC 1978); NSCP 1987 (UBC 1985); 1992 (UBC 1988); 2001/2010/2015 (UBC 1997)|medium||31
+  PNG|1982-2100|3|PNGS 1001-1982 Part 4 (NZ-based); interim amendment 2022/23 (hazard update)|medium|ALT_HIGHER|15
+  RUS|1957-2100|2|SN-8-57 (1957); SNiP II-A.12-69; SNiP II-7-81 (1981, updated SNiP II-7-81*; SP 14.13330)|medium|ALT_HIGHER|6
+  TJK|1957-2100|2|SN-8-57 (1957); SNiP II-A.12-69; SNiP II-7-81 lineage (post-Soviet national code content not documented)|medium|ALT_HIGHER|4
+  rows 39, countries 20
+  rows marked NEEDS_DECISION or without a class: [('SLV', 1900, 1996, 1), ('SLV', 1997, 2100, 3)]
+
+D. regulation pathway to four decimals, full sample and Mw >= 7.5
+  full sample  N 682 G 56  a2 +0.3843  b2 -0.4481  regulation -0.1722
+  Mw >= 7.5    N 59 G 20  a2 +0.3236  b2 -0.5304  regulation -0.1716
+
+E. design class as three indicators (pre-code is the reference), outcome equation
+  class 2 vs 1: -0.213 (SE 0.493, p 0.6661), events 102
+  class 3 vs 1: -0.874 (SE 0.480, p 0.0686), events 200
+  class 4 vs 1: -1.206 (SE 0.502, p 0.0163), events 324
+  equal spacing (cls3 = 2 cls2, cls4 = 3 cls2): F 0.66, p 0.7190

@@ -1,0 +1,79 @@
+================================================================================================
+STAGE 10   SENSITIVITY   (v5 treatment and controls; errors clustered on country)
+================================================================================================
+
+how strong would an unobserved confounder have to be
+------------------------------------------------------------------------------------------------
+  edge                          estimate  residual df  partial R2  RV (to zero)  RV (to insignificance)
+  ----------------------------------------------------------------------------------------------
+  a1 wealth to built-up volume  +0.508    675          0.104       0.287         0.232
+  b1 built-up volume to deaths  +0.271    673          0.062       0.225         0.165
+  a2 wealth to design class     +0.384    675          0.255       0.438         0.396
+  b2 design class to deaths     −0.448    673          0.033       0.169         0.104
+  total effect of wealth        −0.492    675          0.081       0.256         0.198
+
+the benchmark: the same quantity for the covariates that are observed
+------------------------------------------------------------------------------------------------
+  covariate       with deaths  with the design class  the weaker of the two
+  -------------------------------------------------------------------------
+  ln_gdp_pc       0.0542       0.2356                 0.0542
+  ln_expo_ghsl50  0.0615       0.0000                 0.0000
+  Magnitude       0.0145       0.0235                 0.0145
+  ln_depth        0.0006       0.0086                 0.0006
+  ln_pgv          0.0091       0.0018                 0.0018
+  ln_psa_30       0.0082       0.0145                 0.0082
+  ln_pop          0.0180       0.1848                 0.0180
+  the strongest observed covariate                           0.0542   
+  the robustness value of b2                                  0.169   
+  the ratio                                                 3 times   
+
+the observed candidates, one at a time
+------------------------------------------------------------------------------------------------
+  added to the outcome equation                    events  b2      p
+  ------------------------------------------------------------------------
+  national income per head                         682     −0.448  < 0.001
+  national population                              682     −0.448  < 0.001
+  national population density                      677     −0.445  < 0.001
+  urban population share                           682     −0.457  < 0.001
+  regulatory quality                               426     −0.329  0.0893
+  control of corruption                            426     −0.355  0.0821
+  government effectiveness                         426     −0.323  0.1122
+  political corruption                             679     −0.459  < 0.001
+  building-quality control index                   682     −0.437  < 0.001
+  ductile share of the struck stock                664     −0.466  < 0.001
+  site amplification, Vs30                         299     −0.499  0.0360
+  distance from the epicentre to land              682     −0.443  < 0.001
+  the same events, nothing added                   413     −0.371  0.0707
+  ALL ELEVEN AT ONCE (Vs30 excluded for coverage)  413     −0.276  0.1608
+
+  the same 413 events, with the covariates added in groups
+  group added                                  events  countries  b2      p
+  ------------------------------------------------------------------------------
+  no extra covariates                          413     47         −0.371  0.0707
+  income, population, density and urban share  413     47         −0.380  0.0782
+  the four governance measures                 413     47         −0.322  0.1170
+  enforcement and stock quality                413     47         −0.281  0.1617
+
+the two data-driven procedures
+------------------------------------------------------------------------------------------------
+  LASSO kept, after pruning at VIF 5             Magnitude, ln_depth, ln_pga   
+  Cook's distance above 4/N deletes                       50 of 682   
+  specification                      events  total   exposure  regulation  b2      p
+  ----------------------------------------------------------------------------------------
+  the fixed control set (the paper)  682     −0.492  +0.138    −0.172      −0.448  < 0.001
+  LASSO-selected, VIF pruned         682     −0.566  +0.129    −0.114      −0.320  0.0105
+  Cook's deletion, fixed controls    632     −0.467  +0.114    −0.135      −0.346  < 0.001
+  both procedures together           632     −0.524  +0.114    −0.089      −0.249  0.0020
+
+the no-interaction assumption
+------------------------------------------------------------------------------------------------
+  interaction term                    estimate  p
+  ---------------------------------------------------
+  wealth x design class               −0.005    0.965
+  wealth x built-up volume            −0.016    0.675
+  built-up volume x design class      +0.023    0.599
+  joint test that all three are zero  F = 0.55  0.653
+
+================================================================================================
+stage 10 finished in 0.4 s
+================================================================================================

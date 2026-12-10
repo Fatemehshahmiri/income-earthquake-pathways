@@ -1,0 +1,272 @@
+column,group,source,unit,non_null,coverage_pct,description
+Year,event identity,NOAA NCEI / USGS ComCat,,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Mo,event identity,NOAA NCEI / USGS ComCat,,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Dy,event identity,NOAA NCEI / USGS ComCat,,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Hr,event identity,NOAA NCEI / USGS ComCat,,1698,99.9,as supplied in HC_SCM_expanded_dataset.csv
+Mn,event identity,NOAA NCEI / USGS ComCat,,1698,99.9,as supplied in HC_SCM_expanded_dataset.csv
+Sec,event identity,NOAA NCEI / USGS ComCat,,1697,99.9,as supplied in HC_SCM_expanded_dataset.csv
+Location Name,event identity,NOAA NCEI / USGS ComCat,,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Latitude,location,NOAA NCEI / USGS / GAUL,"degrees, km",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Longitude,location,NOAA NCEI / USGS / GAUL,"degrees, km",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+depth,hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",1698,99.9,as supplied in HC_SCM_expanded_dataset.csv
+Magnitude,hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",1698,99.9,as supplied in HC_SCM_expanded_dataset.csv
+MMI(MAX),hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",1661,97.8,as supplied in HC_SCM_expanded_dataset.csv
+PGA(MAX),hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",1639,96.5,as supplied in HC_SCM_expanded_dataset.csv
+PGV(MAX),hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",1639,96.5,as supplied in HC_SCM_expanded_dataset.csv
+PSA 0.3s(MAX),hazard,USGS ShakeMap / ComCat / NOAA,g,1639,96.5,as supplied in HC_SCM_expanded_dataset.csv
+PSA 1.0s(MAX),hazard,USGS ShakeMap / ComCat / NOAA,g,1639,96.5,as supplied in HC_SCM_expanded_dataset.csv
+PSA 3.0s(MAX),hazard,USGS ShakeMap / ComCat / NOAA,g,1639,96.5,as supplied in HC_SCM_expanded_dataset.csv
+Damage ($Mil),loss,NOAA NCEI,millions USD,455,26.8,as supplied in HC_SCM_expanded_dataset.csv
+density,economy,World Bank WDI / IMF CPI,"millions USD, people, per cent, per km2",1635,96.2,as supplied in HC_SCM_expanded_dataset.csv
+TotalGDP($Mil),economy,World Bank WDI / IMF CPI,"millions USD, people, per cent, per km2",1632,96.1,as supplied in HC_SCM_expanded_dataset.csv
+CPI_Value,economy,World Bank WDI / IMF CPI,"millions USD, people, per cent, per km2",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Damage_Adjusted_2024,loss,NOAA NCEI,"millions USD, counts, ordinal class",455,26.8,as supplied in HC_SCM_expanded_dataset.csv
+GDP_Adjusted_2024,economy,World Bank WDI / IMF CPI,"millions USD, people, per cent, per km2",1632,96.1,as supplied in HC_SCM_expanded_dataset.csv
+Detected_Country,location,NOAA NCEI / USGS / GAUL,"degrees, km",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Class,"seismic code, GEM taxonomy",GEM regulatory taxonomy,tier 1-4,866,51.0,as supplied in HC_SCM_expanded_dataset.csv. NOT the design class used in the analysis (Nom_tier) and not used by any analysis script; it agrees with Nom_tier on 398 of the 866 records that carry both
+GEM_Index,"seismic code, GEM taxonomy",GEM regulatory taxonomy,tier 1-4,866,51.0,as supplied in HC_SCM_expanded_dataset.csv
+ISO3,location,NOAA NCEI / USGS / GAUL,"degrees, km",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Country_Name_ISO,location,NOAA NCEI / USGS / GAUL,"degrees, km",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+GDP_source,economy,World Bank WDI / IMF CPI,"millions USD, people, per cent, per km2",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+NOAA_id,event identity,NOAA NCEI / USGS ComCat,,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+USGS_id,event identity,NOAA NCEI / USGS ComCat,,1681,98.9,as supplied in HC_SCM_expanded_dataset.csv
+Damage_Order,loss,NOAA NCEI,"millions USD, counts, ordinal class",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Total_Damage_Mil,loss,NOAA NCEI,"millions USD, counts, ordinal class",459,27.0,as supplied in HC_SCM_expanded_dataset.csv
+Total_Damage_Order,loss,NOAA NCEI,"millions USD, counts, ordinal class",1653,97.3,as supplied in HC_SCM_expanded_dataset.csv
+Deaths,loss,NOAA NCEI,"millions USD, counts, ordinal class",825,48.6,as supplied in HC_SCM_expanded_dataset.csv
+Deaths_Total,loss,NOAA NCEI,"millions USD, counts, ordinal class",834,49.1,as supplied in HC_SCM_expanded_dataset.csv
+GDPpc_WDI_USD,economy,World Bank WDI / IMF CPI,"millions USD, people, per cent, per km2",1632,96.1,as supplied in HC_SCM_expanded_dataset.csv
+GDPpc_Adjusted_2024,economy,World Bank WDI / IMF CPI,"millions USD, people, per cent, per km2",1632,96.1,as supplied in HC_SCM_expanded_dataset.csv
+WB_GDPpc_const2015,economy,World Bank WDI / IMF CPI,"millions USD, people, per cent, per km2",1634,96.2,as supplied in HC_SCM_expanded_dataset.csv
+WB_Population,economy,World Bank WDI / IMF CPI,"millions USD, people, per cent, per km2",1662,97.8,as supplied in HC_SCM_expanded_dataset.csv
+WB_Land_km2,economy,World Bank WDI / IMF CPI,"millions USD, people, per cent, per km2",1635,96.2,as supplied in HC_SCM_expanded_dataset.csv
+WB_Urban_pct,economy,World Bank WDI / IMF CPI,"millions USD, people, per cent, per km2",1662,97.8,as supplied in HC_SCM_expanded_dataset.csv
+WGI_ControlCorruption,governance,World Bank WGI / V-Dem,index,1129,66.5,as supplied in HC_SCM_expanded_dataset.csv
+WGI_RegulatoryQuality,governance,World Bank WGI / V-Dem,index,1126,66.3,as supplied in HC_SCM_expanded_dataset.csv
+WGI_GovEffectiveness,governance,World Bank WGI / V-Dem,index,1126,66.3,as supplied in HC_SCM_expanded_dataset.csv
+VDem_Corruption,governance,World Bank WGI / V-Dem,index,1661,97.8,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Stock_Modern_Share,"exposure, GEM national",GEM Global Exposure Model,"USD, share",1693,99.6,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Stock_Level,"exposure, GEM national",GEM Global Exposure Model,"USD, share",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Adm1_ID,"exposure, GEM admin-1",GEM Global Exposure Model,"USD, people, count, share",1629,95.9,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Adm1_match,"exposure, GEM admin-1",GEM Global Exposure Model,"USD, people, count, share",1629,95.9,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Adm1_share_bldg_CDM_CDH,"exposure, GEM admin-1",GEM Global Exposure Model,"USD, people, count, share",1629,95.9,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Adm1_share_cost_CDM_CDH,"exposure, GEM admin-1",GEM Global Exposure Model,"USD, people, count, share",1629,95.9,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Adm1_share_bldg_CDN,"exposure, GEM admin-1",GEM Global Exposure Model,"USD, people, count, share",1629,95.9,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Adm1_share_bldg_CDH,"exposure, GEM admin-1",GEM Global Exposure Model,"USD, people, count, share",1629,95.9,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Adm1_repl_cost_usd,"exposure, GEM admin-1",GEM Global Exposure Model,"USD, people, count, share",1629,95.9,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Adm1_occupants,"exposure, GEM admin-1",GEM Global Exposure Model,"USD, people, count, share",1629,95.9,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Adm1_buildings,"exposure, GEM admin-1",GEM Global Exposure Model,"USD, people, count, share",1629,95.9,as supplied in HC_SCM_expanded_dataset.csv
+GEM_R50_share_bldg_CDM_CDH,"exposure, GEM 50 km",GEM Global Exposure Model,"USD, people, count, share",1629,95.9,as supplied in HC_SCM_expanded_dataset.csv
+GEM_R50_repl_cost_usd,"exposure, GEM 50 km",GEM Global Exposure Model,"USD, people, count, share",1629,95.9,as supplied in HC_SCM_expanded_dataset.csv
+GEM_R50_occupants,"exposure, GEM 50 km",GEM Global Exposure Model,"USD, people, count, share",1629,95.9,as supplied in HC_SCM_expanded_dataset.csv
+GEM_R50_n_units,"exposure, GEM 50 km",GEM Global Exposure Model,"USD, people, count, share",1629,95.9,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Nat_share_bldg_CDM_CDH,"exposure, GEM national",GEM Global Exposure Model,"USD, share",1693,99.6,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Nat_share_cost_CDM_CDH,"exposure, GEM national",GEM Global Exposure Model,"USD, share",1693,99.6,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Nat_share_bldg_CDN,"exposure, GEM national",GEM Global Exposure Model,"USD, share",1693,99.6,as supplied in HC_SCM_expanded_dataset.csv
+GEM_Nat_repl_cost_usd,"exposure, GEM national",GEM Global Exposure Model,"USD, share",1693,99.6,as supplied in HC_SCM_expanded_dataset.csv
+Pop_Exposed_MMI6plus,population exposed,USGS PAGER,people,385,22.7,as supplied in HC_SCM_expanded_dataset.csv
+Pop_Exposed_MMI7plus,population exposed,USGS PAGER,people,385,22.7,as supplied in HC_SCM_expanded_dataset.csv
+Pop_Exposed_MMI8plus,population exposed,USGS PAGER,people,385,22.7,as supplied in HC_SCM_expanded_dataset.csv
+Vs30_Epicentre,hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",446,26.3,as supplied in HC_SCM_expanded_dataset.csv
+Epicentre_ISO3,location,NOAA NCEI / USGS / GAUL,"degrees, km",1694,99.7,as supplied in HC_SCM_expanded_dataset.csv
+Epicentre_Adm1_name,location,NOAA NCEI / USGS / GAUL,"degrees, km",1694,99.7,as supplied in HC_SCM_expanded_dataset.csv
+Epicentre_to_land_km,location,NOAA NCEI / USGS / GAUL,"degrees, km",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Src_PGA,hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Src_PGV,hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Src_PSA30,hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+ShakeMap_available,hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",1681,98.9,as supplied in HC_SCM_expanded_dataset.csv
+PAGER_available,population exposed,USGS PAGER,people,1681,98.9,as supplied in HC_SCM_expanded_dataset.csv
+PAGER_alertlevel,population exposed,USGS PAGER,people,384,22.6,as supplied in HC_SCM_expanded_dataset.csv
+USGS_match_km,hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",1681,98.9,as supplied in HC_SCM_expanded_dataset.csv
+USGS_match_s,hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",1681,98.9,as supplied in HC_SCM_expanded_dataset.csv
+NOAA_Mag,hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",1697,99.9,as supplied in HC_SCM_expanded_dataset.csv
+NOAA_Depth,hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",1691,99.5,as supplied in HC_SCM_expanded_dataset.csv
+NOAA_MMI,hazard,USGS ShakeMap / ComCat / NOAA,"Mw, km, g, cm/s, MMI, m/s",766,45.1,as supplied in HC_SCM_expanded_dataset.csv
+In_Original_Dataset,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Has_Dollar_Damage,loss,NOAA NCEI,"millions USD, counts, ordinal class",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Sample_A_dollar_complete,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Sample_B_dollar_with_nominal_GEM,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Sample_C_any_damage_info,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+N_flags,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Flag_Country_Mismatch,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Flag_GEM_year_uncertain,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Flag_no_USGS_match,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Flag_weak_USGS_match,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Flag_no_hazard,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Flag_below_Mw_floor,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Flag_no_GDP,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Flag_tsunami,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Flag_damage_is_total_only,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Flag_tsunami_dominated,quality flag / sample membership,dataset build pipeline,boolean,1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+Multi_Country,location,NOAA NCEI / USGS / GAUL,"degrees, km",1699,100.0,as supplied in HC_SCM_expanded_dataset.csv
+NOAA_deaths,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,825,48.6,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_deathsAmountOrder,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,835,49.1,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_injuries,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,1023,60.2,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_injuriesAmountOrder,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,1109,65.3,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_missing,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,20,1.2,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_missingAmountOrder,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,20,1.2,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_housesDestroyed,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,536,31.5,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_housesDestroyedAmountOrder,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,736,43.3,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_housesDamaged,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,523,30.8,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_housesDamagedAmountOrder,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,811,47.7,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_deathsTotal,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,834,49.1,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_deathsAmountOrderTotal,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,841,49.5,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_injuriesTotal,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,1030,60.6,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_injuriesAmountOrderTotal,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,1120,65.9,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_missingTotal,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,23,1.4,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_missingAmountOrderTotal,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,25,1.5,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_housesDestroyedTotal,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,544,32.0,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_housesDestroyedAmountOrderTotal,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,745,43.8,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_housesDamagedTotal,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,498,29.3,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_housesDamagedAmountOrderTotal,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,779,45.9,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_damageMillionsDollars,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,455,26.8,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_damageAmountOrder,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,1699,100.0,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_damageMillionsDollarsTotal,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,459,27.0,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_damageAmountOrderTotal,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,1653,97.3,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_tsunamiEventId,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,240,14.1,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+NOAA_volcanoEventId,casualties and destruction,NOAA NCEI API (re-extracted),count or ordinal class 1-4,10,0.6,"ordinal classes: 1 = 1-50, 2 = 51-100, 3 = 101-1000, 4 = 1001+"
+BQCI_year,enforcement,World Bank Doing Business (discontinued 2021),index 0-15,274,16.1,"Building Quality Control Index for that country and year, median of any repeated source rows"
+BQCI_country_median,enforcement,World Bank Doing Business (discontinued 2021),index 0-15,1650,97.1,country-level median across all available years; this is the variable the published analyses use
+GHSL25_built_s_1975,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 25 km of the epicentre, epoch 1975"
+GHSL25_built_s_1980,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 25 km of the epicentre, epoch 1980"
+GHSL25_built_s_1985,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 25 km of the epicentre, epoch 1985"
+GHSL25_built_s_1990,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 25 km of the epicentre, epoch 1990"
+GHSL25_built_s_1995,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 25 km of the epicentre, epoch 1995"
+GHSL25_built_s_2000,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 25 km of the epicentre, epoch 2000"
+GHSL25_built_s_2005,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 25 km of the epicentre, epoch 2005"
+GHSL25_built_s_2010,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 25 km of the epicentre, epoch 2010"
+GHSL25_built_s_2015,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 25 km of the epicentre, epoch 2015"
+GHSL25_built_s_2020,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 25 km of the epicentre, epoch 2020"
+GHSL25_built_s_2025,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 25 km of the epicentre, epoch 2025"
+GHSL25_built_v_1975,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 25 km of the epicentre, epoch 1975"
+GHSL25_built_v_1980,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 25 km of the epicentre, epoch 1980"
+GHSL25_built_v_1985,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 25 km of the epicentre, epoch 1985"
+GHSL25_built_v_1990,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 25 km of the epicentre, epoch 1990"
+GHSL25_built_v_1995,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 25 km of the epicentre, epoch 1995"
+GHSL25_built_v_2000,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 25 km of the epicentre, epoch 2000"
+GHSL25_built_v_2005,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 25 km of the epicentre, epoch 2005"
+GHSL25_built_v_2010,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 25 km of the epicentre, epoch 2010"
+GHSL25_built_v_2015,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 25 km of the epicentre, epoch 2015"
+GHSL25_built_v_2020,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 25 km of the epicentre, epoch 2020"
+GHSL25_built_v_2025,"exposure, GHSL 25 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 25 km of the epicentre, epoch 2025"
+GHSL25_surface_at_event_year,"exposure, GHSL 25 km disc",derived,m2 or m3,1567,92.2,linear interpolation of the eleven epochs to the event year; zeros set missing because log(0) is undefined
+GHSL25_volume_at_event_year,"exposure, GHSL 25 km disc",derived,m2 or m3,1567,92.2,linear interpolation of the eleven epochs to the event year; zeros set missing because log(0) is undefined
+GHSL50_built_s_1975,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 50 km of the epicentre, epoch 1975"
+GHSL50_built_s_1980,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 50 km of the epicentre, epoch 1980"
+GHSL50_built_s_1985,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 50 km of the epicentre, epoch 1985"
+GHSL50_built_s_1990,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 50 km of the epicentre, epoch 1990"
+GHSL50_built_s_1995,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 50 km of the epicentre, epoch 1995"
+GHSL50_built_s_2000,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 50 km of the epicentre, epoch 2000"
+GHSL50_built_s_2005,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 50 km of the epicentre, epoch 2005"
+GHSL50_built_s_2010,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 50 km of the epicentre, epoch 2010"
+GHSL50_built_s_2015,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 50 km of the epicentre, epoch 2015"
+GHSL50_built_s_2020,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 50 km of the epicentre, epoch 2020"
+GHSL50_built_s_2025,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 50 km of the epicentre, epoch 2025"
+GHSL50_built_v_1975,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 50 km of the epicentre, epoch 1975"
+GHSL50_built_v_1980,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 50 km of the epicentre, epoch 1980"
+GHSL50_built_v_1985,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 50 km of the epicentre, epoch 1985"
+GHSL50_built_v_1990,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 50 km of the epicentre, epoch 1990"
+GHSL50_built_v_1995,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 50 km of the epicentre, epoch 1995"
+GHSL50_built_v_2000,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 50 km of the epicentre, epoch 2000"
+GHSL50_built_v_2005,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 50 km of the epicentre, epoch 2005"
+GHSL50_built_v_2010,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 50 km of the epicentre, epoch 2010"
+GHSL50_built_v_2015,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 50 km of the epicentre, epoch 2015"
+GHSL50_built_v_2020,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 50 km of the epicentre, epoch 2020"
+GHSL50_built_v_2025,"exposure, GHSL 50 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 50 km of the epicentre, epoch 2025"
+GHSL50_surface_at_event_year,"exposure, GHSL 50 km disc",derived,m2 or m3,1639,96.5,linear interpolation of the eleven epochs to the event year; zeros set missing because log(0) is undefined
+GHSL50_volume_at_event_year,"exposure, GHSL 50 km disc",derived,m2 or m3,1639,96.5,linear interpolation of the eleven epochs to the event year; zeros set missing because log(0) is undefined
+GHSL100_built_s_1975,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 100 km of the epicentre, epoch 1975"
+GHSL100_built_s_1980,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 100 km of the epicentre, epoch 1980"
+GHSL100_built_s_1985,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 100 km of the epicentre, epoch 1985"
+GHSL100_built_s_1990,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 100 km of the epicentre, epoch 1990"
+GHSL100_built_s_1995,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 100 km of the epicentre, epoch 1995"
+GHSL100_built_s_2000,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 100 km of the epicentre, epoch 2000"
+GHSL100_built_s_2005,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 100 km of the epicentre, epoch 2005"
+GHSL100_built_s_2010,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 100 km of the epicentre, epoch 2010"
+GHSL100_built_s_2015,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 100 km of the epicentre, epoch 2015"
+GHSL100_built_s_2020,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 100 km of the epicentre, epoch 2020"
+GHSL100_built_s_2025,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up surface within 100 km of the epicentre, epoch 2025"
+GHSL100_built_v_1975,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 100 km of the epicentre, epoch 1975"
+GHSL100_built_v_1980,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 100 km of the epicentre, epoch 1980"
+GHSL100_built_v_1985,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 100 km of the epicentre, epoch 1985"
+GHSL100_built_v_1990,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 100 km of the epicentre, epoch 1990"
+GHSL100_built_v_1995,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 100 km of the epicentre, epoch 1995"
+GHSL100_built_v_2000,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 100 km of the epicentre, epoch 2000"
+GHSL100_built_v_2005,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 100 km of the epicentre, epoch 2005"
+GHSL100_built_v_2010,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 100 km of the epicentre, epoch 2010"
+GHSL100_built_v_2015,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 100 km of the epicentre, epoch 2015"
+GHSL100_built_v_2020,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 100 km of the epicentre, epoch 2020"
+GHSL100_built_v_2025,"exposure, GHSL 100 km disc",JRC GHS-BUILT-V/S R2023A via Google Earth Engine,m2 (surface) or m3 (volume),1699,100.0,"built-up volume within 100 km of the epicentre, epoch 2025"
+GHSL100_surface_at_event_year,"exposure, GHSL 100 km disc",derived,m2 or m3,1679,98.8,linear interpolation of the eleven epochs to the event year; zeros set missing because log(0) is undefined
+GHSL100_volume_at_event_year,"exposure, GHSL 100 km disc",derived,m2 or m3,1679,98.8,linear interpolation of the eleven epochs to the event year; zeros set missing because log(0) is undefined
+GAUL_country,province identification,FAO GAUL via Google Earth Engine,,1311,77.2,country name in the GAUL layer
+GAUL_adm1_code,province identification,FAO GAUL via Google Earth Engine,,1311,77.2,GAUL admin-1 identifier of the struck province
+GAUL_adm1_name,province identification,FAO GAUL via Google Earth Engine,,1311,77.2,name of the struck province
+GEM_adm1_id,province identification,FAO GAUL via Google Earth Engine,,1269,74.7,GEM admin-1 identifier
+PROV_built_s_1975,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up surface of the whole struck province, epoch 1975"
+PROV_built_s_1980,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up surface of the whole struck province, epoch 1980"
+PROV_built_s_1985,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up surface of the whole struck province, epoch 1985"
+PROV_built_s_1990,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up surface of the whole struck province, epoch 1990"
+PROV_built_s_1995,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up surface of the whole struck province, epoch 1995"
+PROV_built_s_2000,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up surface of the whole struck province, epoch 2000"
+PROV_built_s_2005,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up surface of the whole struck province, epoch 2005"
+PROV_built_s_2010,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up surface of the whole struck province, epoch 2010"
+PROV_built_s_2015,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up surface of the whole struck province, epoch 2015"
+PROV_built_s_2020,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up surface of the whole struck province, epoch 2020"
+PROV_built_s_2025,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up surface of the whole struck province, epoch 2025"
+PROV_built_v_1975,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up volume of the whole struck province, epoch 1975"
+PROV_built_v_1980,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up volume of the whole struck province, epoch 1980"
+PROV_built_v_1985,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up volume of the whole struck province, epoch 1985"
+PROV_built_v_1990,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up volume of the whole struck province, epoch 1990"
+PROV_built_v_1995,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up volume of the whole struck province, epoch 1995"
+PROV_built_v_2000,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up volume of the whole struck province, epoch 2000"
+PROV_built_v_2005,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up volume of the whole struck province, epoch 2005"
+PROV_built_v_2010,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up volume of the whole struck province, epoch 2010"
+PROV_built_v_2015,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up volume of the whole struck province, epoch 2015"
+PROV_built_v_2020,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up volume of the whole struck province, epoch 2020"
+PROV_built_v_2025,"exposure, province panel",JRC GHS-BUILT-V/S R2023A over GAUL admin-1 polygons,m2 or m3,966,56.9,"built-up volume of the whole struck province, epoch 2025"
+PROV_surface_at_event_year,"exposure, province panel",derived,m2 or m3,966,56.9,the province series interpolated to the event year
+PROV_volume_at_event_year,"exposure, province panel",derived,m2 or m3,966,56.9,the province series interpolated to the event year
+Nom_tier,"seismic regulation, de jure","frozen country x year code table (GEM, Crowley et al. 2021, and primary national sources)",tier or indicator,1523,89.6,"nominal design class in force that year, 1 = pre-code to 4 = high code"
+Nom_class,"seismic regulation, de jure","frozen country x year code table (GEM, Crowley et al. 2021, and primary national sources)",tier or indicator,1523,89.6,the class label
+Nom_source,"seismic regulation, de jure","frozen country x year code table (GEM, Crowley et al. 2021, and primary national sources)",tier or indicator,1523,89.6,citable source for that row
+Nom_confidence,"seismic regulation, de jure","frozen country x year code table (GEM, Crowley et al. 2021, and primary national sources)",tier or indicator,1523,89.6,coder confidence
+Nom_year_from,"seismic regulation, de jure","frozen country x year code table (GEM, Crowley et al. 2021, and primary national sources)",tier or indicator,1523,89.6,first year of the regime
+Nom_uncertain,"seismic regulation, de jure","frozen country x year code table (GEM, Crowley et al. 2021, and primary national sources)",tier or indicator,1523,89.6,1 if the adoption year is uncertain
+Nom_bin,"seismic regulation, de jure","frozen country x year code table (GEM, Crowley et al. 2021, and primary national sources)",tier or indicator,1523,89.6,1 if the tier is moderate or high (>= 3)
+Nom_any,"seismic regulation, de jure","frozen country x year code table (GEM, Crowley et al. 2021, and primary national sources)",tier or indicator,1523,89.6,1 if any seismic code is in force (>= 2)
+PGV_repaired,hazard,"USGS ShakeMap, with the double-exponentiation of 66 info-route records inverted",cm/s,1639,96.5,peak ground velocity after repair; equal to PGV(MAX) for every plausible record
+Flag_PGV_repaired,quality flag,derived in build_master.py,indicator,1699,100.0,"1 for the 66 records (64 in the analysis universe, 26 in the mortality sample) whose PGV(MAX) exceeded 300 cm/s and was repaired"
+ln_damage_2024usd,outcome,derived in setup.py / setup2.py,ln units or indicator,455,26.8,ln of CPI-adjusted monetary damage
+ln_deaths,outcome,derived in setup.py / setup2.py,ln units or indicator,825,48.6,ln of recorded deaths
+ln_deaths_total,outcome,derived in setup.py / setup2.py,ln units or indicator,834,49.1,ln of total deaths including secondary causes
+fatal_any,outcome,derived in setup.py / setup2.py,ln units or indicator,1699,100.0,"extensive margin: 1 if any death record exists, blank treated as none"
+ln_gdp_total,treatment,derived in setup.py / setup2.py,ln units or indicator,1632,96.1,ln of CPI-adjusted national GDP
+ln_gdp_pc,treatment,derived in setup.py / setup2.py,ln units or indicator,1632,96.1,ln of CPI-adjusted GDP per capita
+ln_density,treatment,derived in setup.py / setup2.py,ln units or indicator,1635,96.2,ln of national population density
+ln_expo_gem_adm1,"exposure, analysis",derived in setup.py / setup2.py,ln units or indicator,1629,95.9,ln of GEM replacement value of the struck province
+ln_expo_gem_r50,"exposure, analysis",derived in setup.py / setup2.py,ln units or indicator,1629,95.9,ln of GEM replacement value within 50 km
+ln_expo_ghsl25,"exposure, analysis",derived in setup.py / setup2.py,ln units or indicator,1567,92.2,ln of GHSL built volume within 25 km at the event year
+ln_expo_ghsl50,"exposure, analysis",derived in setup.py / setup2.py,ln units or indicator,1639,96.5,ln of GHSL built volume within 50 km at the event year
+ln_expo_ghsl100,"exposure, analysis",derived in setup.py / setup2.py,ln units or indicator,1679,98.8,ln of GHSL built volume within 100 km at the event year
+ln_expo_prov,"exposure, analysis",derived in setup.py / setup2.py,ln units or indicator,966,56.9,ln of GHSL built volume of the whole province at the event year
+ln_occupants_adm1,"exposure, analysis",derived in setup.py / setup2.py,ln units or indicator,1629,95.9,ln of province occupants
+ln_occupants_r50,"exposure, analysis",derived in setup.py / setup2.py,ln units or indicator,1629,95.9,ln of occupants within 50 km
+ln_pop_mmi6,"exposure, analysis",derived in setup.py / setup2.py,ln units or indicator,331,19.5,ln of population at MMI >= VI
+ln_depth,"hazard, analysis",derived in setup.py / setup2.py,ln units or indicator,1698,99.9,"ln focal depth, depth floored at 1 km before the log"
+ln_pga,"hazard, analysis",derived in setup.py / setup2.py,ln units or indicator,1639,96.5,ln peak ground acceleration
+ln_pgv,"hazard, analysis",derived in setup.py / setup2.py,ln units or indicator,1639,96.5,"ln peak ground velocity, after the repair described above"
+ln_pgv_asreported,"hazard, diagnostic",derived in setup.py / setup2.py,ln units or indicator,1639,96.5,"ln peak ground velocity as reported, retained so the repair can be undone in a robustness check"
+ln_psa_03,"hazard, analysis",derived in setup.py / setup2.py,ln units or indicator,1639,96.5,ln spectral acceleration 0.3 s
+ln_psa_10,"hazard, analysis",derived in setup.py / setup2.py,ln units or indicator,1639,96.5,ln spectral acceleration 1.0 s
+ln_psa_30,"hazard, analysis",derived in setup.py / setup2.py,ln units or indicator,1624,95.6,ln spectral acceleration 3.0 s
+ln_vs30,"hazard, analysis",derived in setup.py / setup2.py,ln units or indicator,446,26.3,ln Vs30 at the epicentre
+modern_code_share_adm1,"regulation, de facto",derived in setup.py / setup2.py,ln units or indicator,1629,95.9,share of the province stock built to moderate or high code
+period_5yr,design,derived in setup.py / setup2.py,ln units or indicator,1699,100.0,five-year period used for the period fixed effect
+deaths_lo,interval-regression bounds,derived,ln count,834,49.1,"lower bound in logs for deaths; equal to the point value when exactly reported, and the class bounds when only an ordinal class exists"
+deaths_hi,interval-regression bounds,derived,ln count,834,49.1,"upper bound in logs for deaths; equal to the point value when exactly reported, and the class bounds when only an ordinal class exists"
+houses_lo,interval-regression bounds,derived,ln count,739,43.5,"lower bound in logs for houses destroyed; equal to the point value when exactly reported, and the class bounds when only an ordinal class exists"
+houses_hi,interval-regression bounds,derived,ln count,739,43.5,"upper bound in logs for houses destroyed; equal to the point value when exactly reported, and the class bounds when only an ordinal class exists"
+injuries_lo,interval-regression bounds,derived,ln count,1112,65.5,"lower bound in logs for injuries; equal to the point value when exactly reported, and the class bounds when only an ordinal class exists"
+injuries_hi,interval-regression bounds,derived,ln count,1112,65.5,"upper bound in logs for injuries; equal to the point value when exactly reported, and the class bounds when only an ordinal class exists"
+in_analysis_universe,design,derived,indicator,1699,100.0,"1 for the 1,513 events that pass the two pre-specified filters: Mw >= 4.9 and not tsunami-dominated. Every result in the papers is estimated on this subset."
